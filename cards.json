@@ -367876,6 +367876,47 @@
     ]
   },
   {
+    "cardNumber": "UAPR/DGM-1-006",
+    "cardName": "アレン・ウォーカー",
+    "furigana": "あれん うぉーかー",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "D.Gray-man",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1500,
+    "features": [
+      "黒の教団"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】カードを1枚引き、自分の手札を1枚場外に置く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/DGM-1-006",
+    "uniqueId": "570901:UAPR/DGM-1-006",
+    "variants": [
+      {
+        "id": "UAPR/DGM-1-006",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_DGM-1-006.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_DGM-1-006.webp"
+      }
+    ]
+  },
+  {
     "cardNumber": "UAPR/DGM-1-009",
     "cardName": "アレン・ウォーカー",
     "furigana": "あれん うぉーかー",
@@ -367962,6 +368003,47 @@
         "parallel": false,
         "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_DGM-1-010.png?v9",
         "imagePath": "CardsWebP/プロモーションカード/UAPR_DGM-1-010.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/DGM-1-043",
+    "cardName": "アレン・ウォーカー",
+    "furigana": "あれん うぉーかー",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "D.Gray-man",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "紫"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1500,
+    "features": [
+      "黒の教団"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "紫",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】カードを1枚引き、自分の手札を1枚場外に置く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/DGM-1-043",
+    "uniqueId": "570901:UAPR/DGM-1-043",
+    "variants": [
+      {
+        "id": "UAPR/DGM-1-043",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_DGM-1-043.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_DGM-1-043.webp"
       }
     ]
   },
@@ -371540,6 +371622,38 @@
     ]
   },
   {
+    "cardNumber": "UAPR/ICG-AP01",
+    "cardName": "アクションポイントカード(いちご100％)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "いちご100％",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/ICG-AP01",
+    "uniqueId": "570901:UAPR/ICG-AP01",
+    "variants": [
+      {
+        "id": "UAPR/ICG-AP01",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_ICG-AP01.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_ICG-AP01.webp"
+      }
+    ]
+  },
+  {
     "cardNumber": "UAPR/IMC-1-027",
     "cardName": "本田 未央",
     "furigana": "ほんだ みお",
@@ -372968,6 +373082,38 @@
         "parallel": false,
         "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_IYS-1-063.png?v9",
         "imagePath": "CardsWebP/プロモーションカード/UAPR_IYS-1-063.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/JBA-AP01",
+    "cardName": "アクションポイントカード(『ジョジョの奇妙な冒険』シリーズ)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "『ジョジョの奇妙な冒険』シリーズ",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/JBA-AP01",
+    "uniqueId": "570901:UAPR/JBA-AP01",
+    "variants": [
+      {
+        "id": "UAPR/JBA-AP01",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_JBA-AP01.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_JBA-AP01.webp"
       }
     ]
   },
@@ -384283,6 +384429,84 @@
         "parallel": false,
         "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_TTG-1-064.png?v9",
         "imagePath": "CardsWebP/プロモーションカード/UAPR_TTG-1-064.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/UPD-1-036",
+    "cardName": "トウカイテイオー",
+    "furigana": "とうかいていおー",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】カードを1枚引き、自分の手札を1枚場外に置く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/UPD-1-036",
+    "uniqueId": "570901:UAPR/UPD-1-036",
+    "variants": [
+      {
+        "id": "UAPR/UPD-1-036",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_UPD-1-036.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_UPD-1-036.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/UPD-1-078",
+    "cardName": "サイレンススズカ",
+    "furigana": "さいれんすすずか",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "自分の場にカードが1枚もない場合、手札にあるこのカードの必要エナジーを【緑×2】減らす。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/UPD-1-078",
+    "uniqueId": "570901:UAPR/UPD-1-078",
+    "variants": [
+      {
+        "id": "UAPR/UPD-1-078",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_UPD-1-078.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_UPD-1-078.webp"
       }
     ]
   },
