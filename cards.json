@@ -101447,6 +101447,469 @@
     ]
   },
   {
+    "cardNumber": "UA05NC/MHA-3-001",
+    "cardName": "麗日 お茶子",
+    "furigana": "うららか おちゃこ",
+    "rarity": "SP",
+    "cardType": "キャラクター",
+    "title": "僕のヒーローアカデミア",
+    "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "productCode": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "seriesCode": "570705",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 3,
+    "ap": 2,
+    "bp": 2500,
+    "features": [
+      "A組"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "黄黄",
+        "count": 3
+      }
+    ],
+    "effectText": "【登場時】カードを2枚引く。【起動メイン】【ターン1】以下から1つ選ぶ。・自分の場の他の［特徴：A組］を1枚選び、このターン中、BP+1000。・自分の場の〈緑谷 出久〉を1枚選び、アクティブにする。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA05NC/MHA-3-001",
+    "uniqueId": "570705:UA05NC/MHA-3-001",
+    "variants": [
+      {
+        "id": "UA05NC/MHA-3-001",
+        "label": "SP",
+        "rarity": "SP",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA05NC_MHA-3-001.png?v9",
+        "imagePath": "CardsWebP/NEW CARD SELECTION 僕のヒーローアカデミア/UA05NC_MHA-3-001.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA05NC/MHA-3-002",
+    "cardName": "死柄木 弔",
+    "furigana": "しがらき とむら",
+    "rarity": "SP",
+    "cardType": "キャラクター",
+    "title": "僕のヒーローアカデミア",
+    "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "productCode": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "seriesCode": "570705",
+    "color": [
+      "紫"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "紫",
+        "count": 1
+      }
+    ],
+    "effectText": "【レイド】〈死柄木 弔〉アクティブにし、フロントLに移動できる【インパクト（1）】（アタックしてバトルに勝利した時、相手に1ダメージ）【自分のターン中】このキャラとのバトルで敗北した相手のキャラは、退場する代わりに、リムーブエリアに置かれる。【起動メイン】【フロントLにある場合】【ターン1】BP1500以上の相手のフロントLのキャラを2枚まで選び、このターン中、BP-1000。",
+    "trigger": "【レイド】このカードを手札に加えるか、必要エナジーを満たしている場合、レイドさせる。",
+    "triggerType": "レイド",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA05NC/MHA-3-002",
+    "uniqueId": "570705:UA05NC/MHA-3-002",
+    "variants": [
+      {
+        "id": "UA05NC/MHA-3-002",
+        "label": "SP",
+        "rarity": "SP",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA05NC_MHA-3-002.png?v9",
+        "imagePath": "CardsWebP/NEW CARD SELECTION 僕のヒーローアカデミア/UA05NC_MHA-3-002.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA05NC/MHA-3-003",
+    "cardName": "荼毘",
+    "furigana": "だび",
+    "rarity": "SP",
+    "cardType": "キャラクター",
+    "title": "僕のヒーローアカデミア",
+    "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "productCode": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "seriesCode": "570705",
+    "color": [
+      "紫"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 3000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "紫紫",
+        "count": 3
+      }
+    ],
+    "effectText": "【起動メイン】BP1500以上で、元々のBPよりBPが低い相手のフロントLのキャラを1枚選び、このターン中、BP-1000。〈荼毘〉のこの効果は1ターンに1回のみ発動できる。（この効果を得た他のキャラも含め、1回のみ発動できる）",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA05NC/MHA-3-003",
+    "uniqueId": "570705:UA05NC/MHA-3-003",
+    "variants": [
+      {
+        "id": "UA05NC/MHA-3-003",
+        "label": "SP",
+        "rarity": "SP",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA05NC_MHA-3-003.png?v9",
+        "imagePath": "CardsWebP/NEW CARD SELECTION 僕のヒーローアカデミア/UA05NC_MHA-3-003.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA05NC/MHA-3-004",
+    "cardName": "トガヒミコ",
+    "furigana": "とがひみこ",
+    "rarity": "SP",
+    "cardType": "キャラクター",
+    "title": "僕のヒーローアカデミア",
+    "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "productCode": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "seriesCode": "570705",
+    "color": [
+      "紫"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 2000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "紫紫",
+        "count": 3
+      }
+    ],
+    "effectText": "【起動メイン】【レストにする】相手の場に元々のBPよりBPが低いキャラがある場合のみ発動できる。自分の場の特徴を持たないキャラを1枚選び、このターン中、「【アタック時】カードを1枚まで引く。」を与える。〈トガヒミコ〉のこの効果は1ターンに1回のみ発動できる。（この効果を得た他のキャラも含め、1回のみ発動できる）",
+    "trigger": "【カラー】自分の場外から必要エナジーが2以下で消費APが1の紫のキャラカードを1枚自分のフロントLにアクティブで登場させる。",
+    "triggerType": "カラー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA05NC/MHA-3-004",
+    "uniqueId": "570705:UA05NC/MHA-3-004",
+    "variants": [
+      {
+        "id": "UA05NC/MHA-3-004",
+        "label": "SP",
+        "rarity": "SP",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA05NC_MHA-3-004.png?v9",
+        "imagePath": "CardsWebP/NEW CARD SELECTION 僕のヒーローアカデミア/UA05NC_MHA-3-004.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA05NC/MHA-3-005",
+    "cardName": "蛙吹 梅雨",
+    "furigana": "あすい つゆ",
+    "rarity": "SP",
+    "cardType": "キャラクター",
+    "title": "僕のヒーローアカデミア",
+    "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "productCode": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "seriesCode": "570705",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": "3500+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "このターン中に、自分のキャラが場から手札に戻っており、消費APが0の〈蛙吹 梅雨〉を手札から使用していない場合、手札にあるこのカードの消費APを-1する。【アタック時】このターン中に自分のキャラが場から手札に戻っている場合、カードを1枚引き、このキャラはこのターン中、BP+500。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA05NC/MHA-3-005",
+    "uniqueId": "570705:UA05NC/MHA-3-005",
+    "variants": [
+      {
+        "id": "UA05NC/MHA-3-005",
+        "label": "SP",
+        "rarity": "SP",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA05NC_MHA-3-005.png?v9",
+        "imagePath": "CardsWebP/NEW CARD SELECTION 僕のヒーローアカデミア/UA05NC_MHA-3-005.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA05NC/MHA-3-006",
+    "cardName": "緑谷 出久",
+    "furigana": "みどりや いずく",
+    "rarity": "SP",
+    "cardType": "キャラクター",
+    "title": "僕のヒーローアカデミア",
+    "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "productCode": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "seriesCode": "570705",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【起動メイン】【レストにする】相手のフロントLにキャラが3枚以上ある場合のみ発動できる。自分の場の他のキャラを1枚選び、このターン中、BP+500。選んだキャラが〈緑谷 出久〉の場合、さらにこのターン中、「このキャラのBPが5000以上の場合、このキャラは【インパクト（1）】を得る。」を与える。〈緑谷 出久〉のこの効果は1ターンに1回のみ発動できる。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA05NC/MHA-3-006",
+    "uniqueId": "570705:UA05NC/MHA-3-006",
+    "variants": [
+      {
+        "id": "UA05NC/MHA-3-006",
+        "label": "SP",
+        "rarity": "SP",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA05NC_MHA-3-006.png?v9",
+        "imagePath": "CardsWebP/NEW CARD SELECTION 僕のヒーローアカデミア/UA05NC_MHA-3-006.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA05NC/MHA-3-007",
+    "cardName": "切島 鋭児郎",
+    "furigana": "きりしま えいじろう",
+    "rarity": "SP",
+    "cardType": "キャラクター",
+    "title": "僕のヒーローアカデミア",
+    "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "productCode": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "seriesCode": "570705",
+    "color": [
+      "赤"
+    ],
+    "needEnergy": 4,
+    "ap": 2,
+    "bp": "3500+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "赤",
+        "count": 1
+      }
+    ],
+    "effectText": "このキャラはアクティブで登場させる。【インパクト無効】（このキャラとバトルをしたキャラはこのバトル中、インパクトを失う）【登場時】このキャラはこのターン中、「自分のフロントLのキャラ全ては、BP+500。」を得る。自分の場に〈爆豪 勝己〉がある場合、このキャラは次の自分のターン開始時まで、「このキャラは退場せず、BPをマイナスする効果を受けず、相手の効果で選ばれない。」を得る。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA05NC/MHA-3-007",
+    "uniqueId": "570705:UA05NC/MHA-3-007",
+    "variants": [
+      {
+        "id": "UA05NC/MHA-3-007",
+        "label": "SP",
+        "rarity": "SP",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA05NC_MHA-3-007.png?v9",
+        "imagePath": "CardsWebP/NEW CARD SELECTION 僕のヒーローアカデミア/UA05NC_MHA-3-007.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA05NC/MHA-3-008",
+    "cardName": "轟 焦凍",
+    "furigana": "とどろき しょうと",
+    "rarity": "SP",
+    "cardType": "キャラクター",
+    "title": "僕のヒーローアカデミア",
+    "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "productCode": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "seriesCode": "570705",
+    "color": [
+      "赤"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": "2500+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "赤赤",
+        "count": 3
+      }
+    ],
+    "effectText": "【起動メイン】【フロントLにある場合】【ターン1】以下から1つ選ぶ。このターン中に〈轟 焦凍〉が既に選んだ効果は選べない。・自分の場のキャラを1枚選び、このターン中、BP+500。このターン中、次に自分が「BPの範囲に指定がある効果」でキャラを選ぶ際、指定できるBPの範囲+500。・このキャラはこのターン中、「このキャラの1回目のアタック中、このキャラはBP4000以上のキャラにブロックされない。」を得る。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA05NC/MHA-3-008",
+    "uniqueId": "570705:UA05NC/MHA-3-008",
+    "variants": [
+      {
+        "id": "UA05NC/MHA-3-008",
+        "label": "SP",
+        "rarity": "SP",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA05NC_MHA-3-008.png?v9",
+        "imagePath": "CardsWebP/NEW CARD SELECTION 僕のヒーローアカデミア/UA05NC_MHA-3-008.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA05NC/MHA-3-009",
+    "cardName": "爆豪 勝己",
+    "furigana": "ばくごう かつき",
+    "rarity": "SP",
+    "cardType": "キャラクター",
+    "title": "僕のヒーローアカデミア",
+    "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "productCode": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "seriesCode": "570705",
+    "color": [
+      "赤"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": "3000+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "赤",
+        "count": 1
+      }
+    ],
+    "effectText": "自分の場にカードが1枚もない場合、手札にあるこのカードの必要エナジーを【赤×2】減らす。【自分のターン中】このキャラはBP+500。【アタック時】カードを1枚引き、自分の手札を1枚自分の山札の下に置く。このキャラは次の1回アクティブにならない。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA05NC/MHA-3-009",
+    "uniqueId": "570705:UA05NC/MHA-3-009",
+    "variants": [
+      {
+        "id": "UA05NC/MHA-3-009",
+        "label": "SP",
+        "rarity": "SP",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA05NC_MHA-3-009.png?v9",
+        "imagePath": "CardsWebP/NEW CARD SELECTION 僕のヒーローアカデミア/UA05NC_MHA-3-009.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA05NC/MHA-3-010",
+    "cardName": "ホークス",
+    "furigana": "ほーくす",
+    "rarity": "SP",
+    "cardType": "キャラクター",
+    "title": "僕のヒーローアカデミア",
+    "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "productCode": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "seriesCode": "570705",
+    "color": [
+      "赤"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": "3000+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "赤赤",
+        "count": 3
+      }
+    ],
+    "effectText": "【登場時】自分の手札を1枚裏向きで自分の場の〈ホークス〉の下に置いてもよい。【起動メイン】【ターン1】自分の場の〈ホークス〉の下に置かれた裏向きのカードを1枚場外に置く。そうした場合、自分の場の他のキャラを1枚まで選び、そのキャラとこのキャラはこのターン中、BP+1000。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA05NC/MHA-3-010",
+    "uniqueId": "570705:UA05NC/MHA-3-010",
+    "variants": [
+      {
+        "id": "UA05NC/MHA-3-010",
+        "label": "SP",
+        "rarity": "SP",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA05NC_MHA-3-010.png?v9",
+        "imagePath": "CardsWebP/NEW CARD SELECTION 僕のヒーローアカデミア/UA05NC_MHA-3-010.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA05NC/MHA-3-011",
+    "cardName": "ミルコ",
+    "furigana": "みるこ",
+    "rarity": "SP",
+    "cardType": "キャラクター",
+    "title": "僕のヒーローアカデミア",
+    "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "productCode": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "seriesCode": "570705",
+    "color": [
+      "赤"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "赤",
+        "count": 1
+      }
+    ],
+    "effectText": "自分の場にカードが1枚もない場合、手札にあるこのカードの必要エナジーを【赤×2】減らす。【登場時】自分の山札の上から2枚見て、キャラカードを1枚まで場外に置く。残りを望む順で山札の上に置く。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA05NC/MHA-3-011",
+    "uniqueId": "570705:UA05NC/MHA-3-011",
+    "variants": [
+      {
+        "id": "UA05NC/MHA-3-011",
+        "label": "SP",
+        "rarity": "SP",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA05NC_MHA-3-011.png?v9",
+        "imagePath": "CardsWebP/NEW CARD SELECTION 僕のヒーローアカデミア/UA05NC_MHA-3-011.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA05NC/MHA-3-AP01",
+    "cardName": "アクションポイントカード(僕のヒーローアカデミア)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "僕のヒーローアカデミア",
+    "product": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "productCode": "NEW CARD SELECTION 僕のヒーローアカデミア",
+    "seriesCode": "570705",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA05NC/MHA-3-AP01",
+    "uniqueId": "570705:UA05NC/MHA-3-AP01",
+    "variants": [
+      {
+        "id": "UA05NC/MHA-3-AP01",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA05NC_MHA-3-AP01.png?v9",
+        "imagePath": "CardsWebP/NEW CARD SELECTION 僕のヒーローアカデミア/UA05NC_MHA-3-AP01.webp"
+      }
+    ]
+  },
+  {
     "cardNumber": "UA05ST/KMY-1-001",
     "cardName": "我妻 善逸",
     "furigana": "あがつま ぜんいつ",
@@ -356177,6 +356640,13 @@
         "question": "このカードの効果でこのカードの▼カラートリガー▼を「緑のフィールドカード」に代えた場合、フィールドカードを自分のフロントLに登場させることはできますか？",
         "answer": "いいえ、できません。",
         "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA57BT"
+      },
+      {
+        "id": "Q2542",
+        "updatedAt": "2026.12.04",
+        "question": "自分の場のアクティブのフィールドがなく、自分の場のアクティブのフィールドを1枚レストにしない場合、「自分の手札から必要エナジーが4以下で消費APが1の■レイド■を持たない緑のキャラカードを1枚まで自分の場にアクティブで登場させる。」ことだけはできますか？",
+        "answer": "いいえ、できません。自分の場のアクティブのフィールドを1枚レストにできない場合、「カードを1枚引き、自分の手札を1枚場外に置く。自分の手札から必要エナジーが4以下で消費APが1の■レイド■を持たない緑のキャラカードを1枚まで自分の場にアクティブで登場させる。」は全て処理されません。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA57BT"
       }
     ]
   },
@@ -360788,6 +361258,6002 @@
         "parallel": false,
         "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA58BT_DGM-1-AP12.png?v9",
         "imagePath": "CardsWebP/UA58BT/UA58BT_DGM-1-AP12.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-001",
+    "cardName": "イナリワン",
+    "furigana": "いなりわん",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【インパクト無効】（このキャラとバトルをしたキャラはこのバトル中、インパクトを失う）【エナジーLにある場合】自分のアタックフェイズ終了時、このキャラをフロントLに移動させてもよい。【退場時】自分の場のキャラを1枚まで選び、このターン中、【インパクト無効】を与える。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-001",
+    "uniqueId": "570159:UA59BT/UPD-1-001",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-001",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-001.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-001.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-001_p1",
+        "label": "U★ / P1",
+        "rarity": "U★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-001_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2508",
+        "updatedAt": "2026.12.04",
+        "question": "移動させる時にそのラインに空きがない場合どうなりますか？",
+        "answer": "移動させる時にそのラインに空きがない場合、カードを1枚選んでリムーブエリアに置いてから移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-002",
+    "cardName": "オグリキャップ",
+    "furigana": "おぐりきゃっぷ",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 2000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "-",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-002",
+    "uniqueId": "570159:UA59BT/UPD-1-002",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-002",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-002.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-002.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-003",
+    "cardName": "オグリキャップ",
+    "furigana": "おぐりきゃっぷ",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 1,
+    "ap": 1,
+    "bp": 1500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "このキャラがレイドされた時、自分の場のキャラを1枚まで選び、別のラインに移動させる。（レイドしたキャラの【登場時】とこの効果は望む順で処理する）【起動メイン】【レストにする】【手札を1枚場外に置く】自分の場のキャラを1枚選び、別のラインに移動させる。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-003",
+    "uniqueId": "570159:UA59BT/UPD-1-003",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-003",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-003.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-003.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2509",
+        "updatedAt": "2026.12.04",
+        "question": "レイドの処理での「フロントLに移動できる」とこのカードのレイドされた時に発動する効果の「自分の場のキャラを1枚まで選び、別のラインに移動させる。」はどちらを先に処理しますか？",
+        "answer": "レイドの処理「フロントLに移動できる」を行った後、「自分の場のキャラを1枚まで選び、別のラインに移動させる。」を行います。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-004",
+    "cardName": "オグリキャップ",
+    "furigana": "おぐりきゃっぷ",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄+",
+        "count": 2
+      }
+    ],
+    "effectText": "このキャラがアクティブの場合、このキャラの発生エナジー+【黄】。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-004",
+    "uniqueId": "570159:UA59BT/UPD-1-004",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-004",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-004.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-004.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-005",
+    "cardName": "オグリキャップ",
+    "furigana": "おぐりきゃっぷ",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【ステップ】（自分の移動フェイズにフロントLからエナジーLへ移動できる）【自分のターン中】自分の場に〈タマモクロス〉がある場合、このキャラは【インパクト（1）】を得る。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-005",
+    "uniqueId": "570159:UA59BT/UPD-1-005",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-005",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-005.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-005.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-006",
+    "cardName": "オグリキャップ",
+    "furigana": "おぐりきゃっぷ",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【レイド】〈オグリキャップ〉アクティブにし、フロントLに移動できる【フロントLにある場合】自分のアタックフェイズ終了時、自分のエナジーLのキャラと【ステップ】を持つ自分のフロントLのキャラを望む枚数選び、別のラインに移動させる。〈オグリキャップ〉のこの効果は1ターンに1回のみ発動できる。【登場時】自分のAPカードを1枚アクティブにする。",
+    "trigger": "【レイド】このカードを手札に加えるか、必要エナジーを満たしている場合、レイドさせる。",
+    "triggerType": "レイド",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-006",
+    "uniqueId": "570159:UA59BT/UPD-1-006",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-006",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-006.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-006.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-006_p1",
+        "label": "SR★★ / P1",
+        "rarity": "SR★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-006_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2510",
+        "updatedAt": "2026.12.04",
+        "question": "フロントLとエナジーLにカードがそれぞれ4枚ある状態で、このキャラクターの「＃フロントLにある場合＃自分のアタックフェイズ終了時、自分のエナジーLのキャラと▼ステップ▼を持つ自分のフロントLのキャラを望む枚数選び、別のラインに移動させる。」でフロントLのキャラとエナジーLのキャラを選んだ場合、リムーブエリアに移動させないで、それらを入れ替えることができますか？",
+        "answer": "はい、入れ替えられます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      },
+      {
+        "id": "Q2511",
+        "updatedAt": "2026.12.04",
+        "question": "このアタックフェイズ終了時に発動できる効果で移動させる時に空きがないラインからキャラを移動させず、その空きがないラインに別のラインからキャラを移動させる場合はどうなりますか？",
+        "answer": "空きがないラインに移動させる枚数分、カードを選んでリムーブエリアに置いてから同時にそのラインに移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      },
+      {
+        "id": "Q2512",
+        "updatedAt": "2026.12.04",
+        "question": "このカードが自分の場に2枚ある場合、このカードのアタックフェイズ終了時に発動する効果を同じターンにそれぞれ1回ずつ発動できますか？",
+        "answer": "いいえ、どちらか片方しか発動できません。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-007",
+    "cardName": "ゴールドシップ",
+    "furigana": "ごーるどしっぷ",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 1,
+    "ap": 1,
+    "bp": 1500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄黄",
+        "count": 3
+      }
+    ],
+    "effectText": "【登場時】必要エナジーが1以下の自分の場の他のキャラを1枚手札に戻す。戻せない場合、このキャラを手札に戻す。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-007",
+    "uniqueId": "570159:UA59BT/UPD-1-007",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-007",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-007.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-007.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-008",
+    "cardName": "サクラチヨノオー",
+    "furigana": "さくらちよのおー",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【退場時】カードを1枚引く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-008",
+    "uniqueId": "570159:UA59BT/UPD-1-008",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-008",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-008.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-008.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-008_p1",
+        "label": "C★ / P1",
+        "rarity": "C★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-008_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-009",
+    "cardName": "サクラバクシンオー",
+    "furigana": "さくらばくしんおー",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 3000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】【エナジーLにある場合】自分の手札を1枚場外に置く。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-009",
+    "uniqueId": "570159:UA59BT/UPD-1-009",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-009",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-009.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-009.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-009_p1",
+        "label": "C★ / P1",
+        "rarity": "C★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-009_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-010",
+    "cardName": "スーパークリーク",
+    "furigana": "すーぱーくりーく",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 2000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄黄",
+        "count": 3
+      }
+    ],
+    "effectText": "【インパクト無効】（このキャラとバトルをしたキャラはこのバトル中、インパクトを失う）【フロントLにある場合】BP3000以下の自分のフロントLのキャラは、相手のキャラの効果で選ばれない。【登場時】自分の山札の上から7枚見て、【レイド】を持つキャラカードを1枚まで公開し手札に加える。残りを望む順で山札の下に置く。手札に加えた場合、自分の手札を1枚場外に置く。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-010",
+    "uniqueId": "570159:UA59BT/UPD-1-010",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-010",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-010.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-010.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-010_p1",
+        "label": "R★★ / P1",
+        "rarity": "R★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-010_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2513",
+        "updatedAt": "2026.12.04",
+        "question": "「相手のキャラの効果で選ばれない。」の「効果で選ばれない。」とはどういうことですか？",
+        "answer": "「相手のフロントLのキャラクターを1枚選び、退場させる。」のような、「選び」と書かれている効果で選ぶことができないということです。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-011",
+    "cardName": "タマモクロス",
+    "furigana": "たまもくろす",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": "1000+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "このキャラが移動した時、このキャラはこのターン中、BP+1000と「このキャラはBP4000以上のキャラにブロックされない。」を得る。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-011",
+    "uniqueId": "570159:UA59BT/UPD-1-011",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-011",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-011.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-011.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-012",
+    "cardName": "タマモクロス",
+    "furigana": "たまもくろす",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【ステップ】（自分の移動フェイズにフロントLからエナジーLへ移動できる）このキャラはBP4000以上のキャラにブロックされない。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-012",
+    "uniqueId": "570159:UA59BT/UPD-1-012",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-012",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-012.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-012.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-013",
+    "cardName": "タマモクロス",
+    "furigana": "たまもくろす",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄黄",
+        "count": 3
+      }
+    ],
+    "effectText": "【ステップ】（自分の移動フェイズにフロントLからエナジーLへ移動できる）【登場時】自分の場のキャラを1枚まで選び、別のラインに移動させる。",
+    "trigger": "【カラー】相手のフロントLのキャラを1枚選び、レストにする。それは次の1回アクティブにならない。",
+    "triggerType": "カラー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-013",
+    "uniqueId": "570159:UA59BT/UPD-1-013",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-013",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-013.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-013.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2514",
+        "updatedAt": "2026.12.04",
+        "question": "移動させる時にそのラインに空きがない場合どうなりますか？",
+        "answer": "移動させる時にそのラインに空きがない場合、カードを1枚選んでリムーブエリアに置いてから移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-014",
+    "cardName": "タマモクロス",
+    "furigana": "たまもくろす",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【レイド】〈タマモクロス〉アクティブにし、フロントLに移動できる【ステップ】（自分の移動フェイズにフロントLからエナジーLへ移動できる）このキャラがエナジーLからフロントLに移動した時、相手のフロントLのレストのキャラが1枚以下の場合、相手のフロントLのキャラを1枚まで選び、レストにする。このキャラがフロントLからエナジーLに移動した時、カードを1枚引く。",
+    "trigger": "【レイド】このカードを手札に加えるか、必要エナジーを満たしている場合、レイドさせる。",
+    "triggerType": "レイド",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-014",
+    "uniqueId": "570159:UA59BT/UPD-1-014",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-014",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-014.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-014.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-014_p1",
+        "label": "R★★ / P1",
+        "rarity": "R★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-014_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-015",
+    "cardName": "ニシノフラワー",
+    "furigana": "にしのふらわー",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】カードを1枚引き、自分の手札を1枚場外に置く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-015",
+    "uniqueId": "570159:UA59BT/UPD-1-015",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-015",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-015.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-015.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-015_p1",
+        "label": "U★ / P1",
+        "rarity": "U★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-015_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-016",
+    "cardName": "ハルウララ",
+    "furigana": "はるうらら",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "このカードが自分の黄のカードの効果で手札から場外に置かれた時、カードを1枚引く。【インパクト（1）】（アタックしてバトルに勝利した時、相手に1ダメージ）",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-016",
+    "uniqueId": "570159:UA59BT/UPD-1-016",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-016",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-016.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-016.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-017",
+    "cardName": "ハルウララ",
+    "furigana": "はるうらら",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄黄",
+        "count": 3
+      }
+    ],
+    "effectText": "このカードが自分の手札から場外に置かれた時、このカードの【退場時】を発動する。このキャラは相手のキャラの効果で選ばれない。【退場時】自分の黄のエナジーが3以上の場合、自分の手札を1～2枚場外に置いてもよい。そうした場合、このカードを自分のフロントLに『レスト』で登場させる。手札を2枚場外に置いた場合、『アクティブ』に代わる。〈ハルウララ〉のこの効果は1ターンに113回まで発動できる。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-017",
+    "uniqueId": "570159:UA59BT/UPD-1-017",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-017",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-017.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-017.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-017_p1",
+        "label": "SR★★ / P1",
+        "rarity": "SR★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-017_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2515",
+        "updatedAt": "2026.12.04",
+        "question": "「相手のキャラの効果で選ばれない。」の「効果で選ばれない。」とはどういうことですか？",
+        "answer": "「相手のフロントLのキャラクターを1枚選び、退場させる。」のような、「選び」と書かれている効果で選ぶことができないということです。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-018",
+    "cardName": "ヒシアケボノ",
+    "furigana": "ひしあけぼの",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 6,
+    "ap": 2,
+    "bp": "4500+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【インパクト無効】（このキャラとバトルをしたキャラはこのバトル中、インパクトを失う）【起動メイン】【フロントLにある場合】【ターン1】自分の場の他のキャラを1枚まで選び、そのキャラとこのキャラは、このターン中、BP+3000。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-018",
+    "uniqueId": "570159:UA59BT/UPD-1-018",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-018",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-018.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-018.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-018_p1",
+        "label": "U★ / P1",
+        "rarity": "U★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-018_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-019",
+    "cardName": "ミホノブルボン",
+    "furigana": "みほのぶるぼん",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 5,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】自分の手札を2枚場外に置いてもよい。そうした場合、自分の場外から〈ライスシャワー〉を1枚まで手札に加える。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-019",
+    "uniqueId": "570159:UA59BT/UPD-1-019",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-019",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-019.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-019.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-020",
+    "cardName": "ミホノブルボン",
+    "furigana": "みほのぶるぼん",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 3000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄黄",
+        "count": 3
+      }
+    ],
+    "effectText": "【登場時】自分の手札が3枚以下の場合、「カードを1枚引く。その後、APを1支払ってもよい。そうした場合、さらにカードを2枚引く。」をする。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-020",
+    "uniqueId": "570159:UA59BT/UPD-1-020",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-020",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-020.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-020.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-021",
+    "cardName": "ミホノブルボン",
+    "furigana": "みほのぶるぼん",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】自分の手札が3枚以下の場合、カードを1枚引く。【起動メイン】【レストにする】【ターン1】自分の手札が3枚以下の場合のみ発動できる。自分の場の他のキャラを1枚まで選び、このターン中、BP+1000。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-021",
+    "uniqueId": "570159:UA59BT/UPD-1-021",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-021",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-021.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-021.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-021_p1",
+        "label": "R★ / P1",
+        "rarity": "R★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-021_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-022",
+    "cardName": "ミホノブルボン",
+    "furigana": "みほのぶるぼん",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": "4000+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【インパクト無効】（このキャラとバトルをしたキャラはこのバトル中、インパクトを失う）【登場時】自分の手札を2枚場外に置いてもよい。そうした場合、このキャラをアクティブにする。【アタック時】このターン中に自分の効果で自分の手札を2枚以上場外に置いている場合、自分の場のキャラを1枚まで選び、このターン中、BP+1000し、自分の手札が3枚以下なら、カードを1枚引く。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-022",
+    "uniqueId": "570159:UA59BT/UPD-1-022",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-022",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-022.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-022.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-022_p1",
+        "label": "SR★★ / P1",
+        "rarity": "SR★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-022_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2516",
+        "updatedAt": "2026.12.04",
+        "question": "このターン中に自分の効果で手札を2枚以上場外に置いていない場合、このキャラクターのアタック時に自分の手札が3枚以下の場合、カードを1枚引けますか？",
+        "answer": "いいえ、引けません。このターン中に自分の効果で手札を2枚以上場外に置いていて、自分の手札が3枚以下の場合にカードを1枚引きます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-023",
+    "cardName": "ヤエノムテキ",
+    "furigana": "やえのむてき",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": "3000+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【ステップ】（自分の移動フェイズにフロントLからエナジーLへ移動できる）このキャラがエナジーLからフロントLに移動した時、このキャラはこのターン中、BP+1000。このキャラがフロントLからエナジーLに移動した時、カードを1枚引く。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-023",
+    "uniqueId": "570159:UA59BT/UPD-1-023",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-023",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-023.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-023.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-023_p1",
+        "label": "R★ / P1",
+        "rarity": "R★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-023_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-024",
+    "cardName": "ライスシャワー",
+    "furigana": "らいすしゃわー",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": "1500+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【自分のターン中】このターン中に自分の効果で自分の手札を2枚以上場外に置いている場合、このキャラはBP+1500。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-024",
+    "uniqueId": "570159:UA59BT/UPD-1-024",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-024",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-024.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-024.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-025",
+    "cardName": "ライスシャワー",
+    "furigana": "らいすしゃわー",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 1,
+    "ap": 1,
+    "bp": 2000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【起動メイン】【レストにする】【手札を2枚場外に置く】自分の場の他のキャラを1枚まで選び、アクティブにする。自分の場の他のキャラを1枚まで選び、このターン中、BP+1000。",
+    "trigger": "【カラー】相手のフロントLのキャラを1枚選び、レストにする。それは次の1回アクティブにならない。",
+    "triggerType": "カラー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-025",
+    "uniqueId": "570159:UA59BT/UPD-1-025",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-025",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-025.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-025.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-026",
+    "cardName": "ライスシャワー",
+    "furigana": "らいすしゃわー",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 3000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄黄",
+        "count": 3
+      }
+    ],
+    "effectText": "【登場時】カードを1枚引き、自分の手札を1枚場外に置く。その後、APを1支払ってもよい。そうした場合、カードを4枚引き、自分の手札を1枚場外に置き、このターンのメインフェイズ終了時、自分の手札を全て場外に置く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-026",
+    "uniqueId": "570159:UA59BT/UPD-1-026",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-026",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-026.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-026.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-026_p1",
+        "label": "R★ / P1",
+        "rarity": "R★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-026_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-027",
+    "cardName": "ライスシャワー",
+    "furigana": "らいすしゃわー",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 5,
+    "ap": 1,
+    "bp": "3500+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【レイド】〈ライスシャワー〉アクティブにし、フロントLに移動できる【アタック時】【ブロック時】自分の手札の枚数が相手より2枚以上少ないか、このターン中に自分の効果で自分の手札を2枚以上場外に置いている場合、このキャラはこのターン中、BP+1000と【インパクト（1）】を得る。【起動メイン】【ターン1】このキャラが登場したターン中で、このターン中に自分の効果で自分の手札を2枚以上場外に置いている場合のみ発動できる。このキャラはこのターン中、【狙い撃ち】を得る。",
+    "trigger": "【レイド】このカードを手札に加えるか、必要エナジーを満たしている場合、レイドさせる。",
+    "triggerType": "レイド",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-027",
+    "uniqueId": "570159:UA59BT/UPD-1-027",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-027",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-027.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-027.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-027_p1",
+        "label": "SR★★ / P1",
+        "rarity": "SR★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-027_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-028",
+    "cardName": "メジロアルダン",
+    "furigana": "めじろあるだん",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1000,
+    "features": [
+      "メジロ家"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "黄+",
+        "count": 2
+      }
+    ],
+    "effectText": "【起動メイン】【レストにする】【ターン1】このキャラはこのターン中、発生エナジー+【黄】と「メインフェイズ終了時、このキャラを退場させる。」を得る。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-028",
+    "uniqueId": "570159:UA59BT/UPD-1-028",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-028",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-028.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-028.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-029",
+    "cardName": "秋川 やよい",
+    "furigana": "あきかわ やよい",
+    "rarity": "U",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "自分のAPカードを2枚まで選び、アクティブにする。",
+    "trigger": "【ファイナル】自分のライフが無い場合、自分の山札の上から1枚を自分のライフエリアに置く。",
+    "triggerType": "ファイナル",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-029",
+    "uniqueId": "570159:UA59BT/UPD-1-029",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-029",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-029.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-029.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-030",
+    "cardName": "あんし～ん笹針師、参☆上",
+    "furigana": "あんし～んささばりし さん じょう",
+    "rarity": "C",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 6,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "自分の場のキャラを1枚選ぶ。自分の山札の上から2枚を公開し、望む順で山札の下に置く。公開したカードの必要エナジーの合計が、4以上の場合、選んだキャラにこのターン中、【インパクト（2）】と「【アタック時】カードを1枚まで引く。」を与える。9以上の場合、選んだキャラにさらにこのターン中、【ダメージ（2）】と「【アタック時】カードを1枚まで引く。」を与える。10以上の場合、選んだキャラを退場させる。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-030",
+    "uniqueId": "570159:UA59BT/UPD-1-030",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-030",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-030.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-030.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-031",
+    "cardName": "駆けよ、駆けよ、駆けよ！！",
+    "furigana": "かけよ かけよ かけよ",
+    "rarity": "U",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "BP5000以下の相手のフロントLのキャラを1枚選び、『レストにする。それは次の1回アクティブにならない』。自分の場に〈オグリキャップ〉がある場合、『退場させる』に代えてもよい。",
+    "trigger": "【スペシャル】相手のフロントLのキャラを1枚選び、退場させる。",
+    "triggerType": "スペシャル",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-031",
+    "uniqueId": "570159:UA59BT/UPD-1-031",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-031",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-031.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-031.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-032",
+    "cardName": "『幸せ』が舞う時",
+    "furigana": "しあわせ がまうとき",
+    "rarity": "U",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 5,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "このカードは自分の場に〈ライスシャワー〉がある場合のみ使用できる。BP5000以下の相手のフロントLのキャラを1枚まで選び、退場させる。自分の他の手札が3枚以下の場合、APを1支払ってもよい。そうした場合、カードを2枚引く。",
+    "trigger": "【スペシャル】相手のフロントLのキャラを1枚選び、退場させる。",
+    "triggerType": "スペシャル",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-032",
+    "uniqueId": "570159:UA59BT/UPD-1-032",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-032",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-032.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-032.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-033",
+    "cardName": "一粒の安らぎ",
+    "furigana": "ひとつぶのやすらぎ",
+    "rarity": "C",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 5,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "自分の場のキャラを1枚まで選び、このターン中、BP+2000。自分のライフが6以下の場合、自分の山札の上から1枚を表向きで自分のライフエリアに置く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-033",
+    "uniqueId": "570159:UA59BT/UPD-1-033",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-033",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-033.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-033.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-034",
+    "cardName": "ゴールドシップ",
+    "furigana": "ごーるどしっぷ",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【エナジーLにある場合】自分のアタックフェイズ終了時、このキャラをフロントLに移動させてもよい。【退場時】自分の場外から【ファイナルトリガー】を持つカードを1枚まで手札に加える。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-034",
+    "uniqueId": "570159:UA59BT/UPD-1-034",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-034",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-034.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-034.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-034_p1",
+        "label": "U★ / P1",
+        "rarity": "U★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-034_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2517",
+        "updatedAt": "2026.12.04",
+        "question": "移動させる時にそのラインに空きがない場合どうなりますか？",
+        "answer": "移動させる時にそのラインに空きがない場合、カードを1枚選んでリムーブエリアに置いてから移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-035",
+    "cardName": "ゴールドシップ",
+    "furigana": "ごーるどしっぷ",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": "1500+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青青",
+        "count": 3
+      }
+    ],
+    "effectText": "このキャラのBPが6000以上の場合、このキャラは【インパクト（1）】を得る。【起動メイン】【手札を1枚場外に置く】【ターン1】自分の手札1枚につき、このキャラは『このターン中』、BP+500。このキャラがエナジーLにある場合、『次の自分のターン開始時まで』に代わり、このキャラをフロントLに移動させる。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-035",
+    "uniqueId": "570159:UA59BT/UPD-1-035",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-035",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-035.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-035.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-035_p1",
+        "label": "SR★★ / P1",
+        "rarity": "SR★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-035_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2518",
+        "updatedAt": "2026.12.04",
+        "question": "【起動メイン】で参照する手札の枚数は「＃手札を1枚場外に置く＃」をした後の枚数ですか？",
+        "answer": "はい、「＃手札を1枚場外に置く＃」をした後の枚数です。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      },
+      {
+        "id": "Q2519",
+        "updatedAt": "2026.12.04",
+        "question": "移動させる時にそのラインに空きがない場合どうなりますか？",
+        "answer": "移動させる時にそのラインに空きがない場合、カードを1枚選んでリムーブエリアに置いてから移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-036",
+    "cardName": "トウカイテイオー",
+    "furigana": "とうかいていおー",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】カードを1枚引き、自分の手札を1枚場外に置く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-036",
+    "uniqueId": "570159:UA59BT/UPD-1-036",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-036",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-036.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-036.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-037",
+    "cardName": "トウカイテイオー",
+    "furigana": "とうかいていおー",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 5,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】自分の場に〈シンボリルドルフ〉がある場合、カードを1枚引く。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-037",
+    "uniqueId": "570159:UA59BT/UPD-1-037",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-037",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-037.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-037.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-038",
+    "cardName": "トウカイテイオー",
+    "furigana": "とうかいていおー",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 3000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青青",
+        "count": 3
+      }
+    ],
+    "effectText": "【登場時】カードを1枚引き、自分の手札を1枚場外に置く。【起動メイン】【レストにする】【このカードを退場させる】元々の必要エナジーが7の自分の場のキャラを1枚選び、このターン中、BP+1000と〔【インパクト（1）】か【ダメージ（2）】〕を与える。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-038",
+    "uniqueId": "570159:UA59BT/UPD-1-038",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-038",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-038.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-038.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-038_p1",
+        "label": "R★ / P1",
+        "rarity": "R★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-038_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2520",
+        "updatedAt": "2026.12.04",
+        "question": "「元々の必要エナジー」とは何ですか？",
+        "answer": "そのカードの左上に記載されている必要エナジーのことです。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-039",
+    "cardName": "トウカイテイオー",
+    "furigana": "とうかいていおー",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 7,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【ステップ】（自分の移動フェイズにフロントLからエナジーLへ移動できる）自分の他の手札が6枚以上ある場合、全ての場所でこのカードの必要エナジーを【青×3】減らす。【登場時】このキャラをアクティブにする。このキャラが自分の効果で登場していた場合、このキャラはこのターン中、【インパクト（1）】を得る。【退場時】カードを1枚引く。その後、自分の手札を1枚場外に置いてもよい。そうした場合、このカードを自分の山札の下に置く。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-039",
+    "uniqueId": "570159:UA59BT/UPD-1-039",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-039",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-039.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-039.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-039_p1",
+        "label": "SR★★ / P1",
+        "rarity": "SR★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-039_p1.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-039_p2",
+        "label": "SR★★★ / P2",
+        "rarity": "SR★★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-039_p2.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-040",
+    "cardName": "ナイスネイチャ",
+    "furigana": "ないすねいちゃ",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 3000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "自分の場にカードが1枚もない場合、手札にあるこのカードの必要エナジーを【青×3】減らす。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-040",
+    "uniqueId": "570159:UA59BT/UPD-1-040",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-040",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-040.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-040.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-040_p1",
+        "label": "C★ / P1",
+        "rarity": "C★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-040_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-041",
+    "cardName": "ヒシアマゾン",
+    "furigana": "ひしあまぞん",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青+",
+        "count": 2
+      }
+    ],
+    "effectText": "このキャラがアクティブの場合、このキャラの発生エナジー+【青】。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-041",
+    "uniqueId": "570159:UA59BT/UPD-1-041",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-041",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-041.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-041.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-041_p1",
+        "label": "U★ / P1",
+        "rarity": "U★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-041_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-042",
+    "cardName": "マヤノトップガン",
+    "furigana": "まやのとっぷがん",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": "2000+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青青",
+        "count": 3
+      }
+    ],
+    "effectText": "【相手のターン中】このキャラはBP+2000。【登場時】BP1500以上の相手の場のキャラを1枚まで選び、このターン中、BP-1000。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-042",
+    "uniqueId": "570159:UA59BT/UPD-1-042",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-042",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-042.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-042.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-042_p1",
+        "label": "U★ / P1",
+        "rarity": "U★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-042_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-043",
+    "cardName": "エアグルーヴ",
+    "furigana": "えあぐるーゔ",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 5,
+    "ap": 1,
+    "bp": 4000,
+    "features": [
+      "生徒会"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【インパクト無効】（このキャラとバトルをしたキャラはこのバトル中、インパクトを失う）【起動メイン】【ターン1】このキャラが登場したターン中のみ発動できる。必要エナジーが3以下の自分の場のキャラを1枚自分の山札の下に置く。そうした場合、自分の山札の上から4枚見て、キャラカードを2枚まで公開し手札に加える。残りを場外に置く。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-043",
+    "uniqueId": "570159:UA59BT/UPD-1-043",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-043",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-043.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-043.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-043_p1",
+        "label": "R★★ / P1",
+        "rarity": "R★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-043_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-044",
+    "cardName": "シンボリルドルフ",
+    "furigana": "しんぼりるどるふ",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 2000,
+    "features": [
+      "生徒会"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "-",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-044",
+    "uniqueId": "570159:UA59BT/UPD-1-044",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-044",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-044.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-044.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-045",
+    "cardName": "シンボリルドルフ",
+    "furigana": "しんぼりるどるふ",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 3000,
+    "features": [
+      "生徒会"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】カードを1枚引き、自分の手札を1枚場外に置く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-045",
+    "uniqueId": "570159:UA59BT/UPD-1-045",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-045",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-045.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-045.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-046",
+    "cardName": "シンボリルドルフ",
+    "furigana": "しんぼりるどるふ",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 1,
+    "ap": 1,
+    "bp": 1500,
+    "features": [
+      "生徒会"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青青",
+        "count": 3
+      }
+    ],
+    "effectText": "【登場時】必要エナジーが1以下の自分の場の他のキャラを1枚手札に戻す。戻せない場合、このキャラを手札に戻す。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-046",
+    "uniqueId": "570159:UA59BT/UPD-1-046",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-046",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-046.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-046.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-047",
+    "cardName": "シンボリルドルフ",
+    "furigana": "しんぼりるどるふ",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 3000,
+    "features": [
+      "生徒会"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青青+",
+        "count": 4
+      }
+    ],
+    "effectText": "【起動メイン】【レストにする】必要エナジーが3以下の自分の場のキャラを1枚自分の山札の下に置く。そうした場合、カードを1枚引き、このキャラはこのターン中、発生エナジー+【青】。",
+    "trigger": "【カラー】BP3500以下の相手のフロントLのキャラを1枚選び、手札に戻す。",
+    "triggerType": "カラー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-047",
+    "uniqueId": "570159:UA59BT/UPD-1-047",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-047",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-047.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-047.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-048",
+    "cardName": "シンボリルドルフ",
+    "furigana": "しんぼりるどるふ",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 7,
+    "ap": 1,
+    "bp": 5000,
+    "features": [
+      "生徒会"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【レイド】〈シンボリルドルフ〉アクティブにし、フロントLに移動できる【登場時】自分の手札から、元々の必要エナジーがそれぞれ異なり、消費APが1で【レイド】を持たない青のキャラカードを、自分の場のキャラが合計7枚以下になるように望む枚数、自分の場の空いている箇所にレストで登場させる。自分の場のキャラを1枚まで選び、アクティブにする。",
+    "trigger": "【レイド】このカードを手札に加えるか、必要エナジーを満たしている場合、レイドさせる。",
+    "triggerType": "レイド",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-048",
+    "uniqueId": "570159:UA59BT/UPD-1-048",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-048",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-048.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-048.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-048_p1",
+        "label": "SR★★ / P1",
+        "rarity": "SR★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-048_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2521",
+        "updatedAt": "2026.12.04",
+        "question": "「自分の手札から、元々の必要エナジーがそれぞれ異なり、消費APが1で■レイド■を持たない青のキャラを、自分の場のキャラが合計7枚以下になるように望む枚数、自分の場の空いている箇所にレストで登場させる。」とはどういうことですか？",
+        "answer": "自分の場のキャラクターと登場させるキャラクターを合わせて7枚以下になるように、自分の手札から望む枚数条件を満たすキャラクターをレストで登場させられる効果です。この効果では空いている箇所にのみ登場させることができるので、既にキャラクターが上限数いるラインには登場させることはできません。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-049",
+    "cardName": "ナリタブライアン",
+    "furigana": "なりたぶらいあん",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 6,
+    "ap": 1,
+    "bp": 4000,
+    "features": [
+      "生徒会"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【2回ブロック】（このキャラがこのターン初めてブロックした時、アクティブにする）【アタック時】BP3000以下の相手のフロントLのキャラを1枚選んでもよい。そうした場合、相手は選ばれたキャラをエナジーLに移動させるか、選ばれたキャラより高いBPのエナジーLのキャラ1枚と選ばれたキャラの位置を入れ替える。〈ナリタブライアン〉のこの効果は1ターンに1回のみ発動できる。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-049",
+    "uniqueId": "570159:UA59BT/UPD-1-049",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-049",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-049.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-049.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-049_p1",
+        "label": "R★★ / P1",
+        "rarity": "R★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-049_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2522",
+        "updatedAt": "2026.12.04",
+        "question": "この【アタック時】で相手のBP3000以下の相手のフロントLのキャラを1枚選んだ時、相手のエナジーLに選ばれたキャラより高いBPのキャラがない場合、相手は選ばれたキャラをエナジーLに移動させなければなりませんか？",
+        "answer": "はい、移動させなければなりません。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      },
+      {
+        "id": "Q2523",
+        "updatedAt": "2026.12.04",
+        "question": "このカードが自分の場に2枚ある場合、このカードの【アタック時】を同じターンにそれぞれ1回ずつ発動できますか？",
+        "answer": "いいえ、どちらか片方しか発動できません。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-050",
+    "cardName": "ウイニングチケット",
+    "furigana": "ういにんぐちけっと",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 2500,
+    "features": [
+      "BNW"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青青",
+        "count": 3
+      }
+    ],
+    "effectText": "このキャラと同じラインに〈ビワハヤヒデ〉と〈ナリタタイシン〉がある場合、このキャラは「このキャラはBP3000以下のキャラにブロックされない。」と「このキャラはBP4000以上のキャラにブロックされない。」を得る。【起動メイン】【エナジーLにある場合】【ターン1】このキャラをフロントLに移動させる。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-050",
+    "uniqueId": "570159:UA59BT/UPD-1-050",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-050",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-050.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-050.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-050_p1",
+        "label": "C★ / P1",
+        "rarity": "C★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-050_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2524",
+        "updatedAt": "2026.12.04",
+        "question": "移動させる時にそのラインに空きがない場合どうなりますか？",
+        "answer": "移動させる時にそのラインに空きがない場合、カードを1枚選んでリムーブエリアに置いてから移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-051",
+    "cardName": "ナリタタイシン",
+    "furigana": "なりたたいしん",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2000,
+    "features": [
+      "BNW"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "このキャラはBP4000以上のキャラにブロックされない。【起動メイン】【エナジーLにある場合】【ターン1】このキャラをフロントLに移動させる。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-051",
+    "uniqueId": "570159:UA59BT/UPD-1-051",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-051",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-051.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-051.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-051_p1",
+        "label": "C★ / P1",
+        "rarity": "C★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-051_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2525",
+        "updatedAt": "2026.12.04",
+        "question": "移動させる時にそのラインに空きがない場合どうなりますか？",
+        "answer": "移動させる時にそのラインに空きがない場合、カードを1枚選んでリムーブエリアに置いてから移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-052",
+    "cardName": "ビワハヤヒデ",
+    "furigana": "びわはやひで",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 4000,
+    "features": [
+      "BNW"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【自分のターン中】このターン中に移動フェイズ以外で自分か相手の場のキャラが移動している場合、このキャラは「このキャラはBP3000以下のキャラにブロックされない。」を得る。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-052",
+    "uniqueId": "570159:UA59BT/UPD-1-052",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-052",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-052.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-052.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-052_p1",
+        "label": "U★ / P1",
+        "rarity": "U★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-052_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-053",
+    "cardName": "メジロアルダン",
+    "furigana": "めじろあるだん",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 1,
+    "ap": 1,
+    "bp": 2000,
+    "features": [
+      "メジロ家"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】自分の山札の上から3枚見て、［特徴：メジロ家］を1枚まで公開し手札に加える。残りを場外に置くか、望む順で山札の下に置く。手札に加えた場合、自分の手札を1枚場外に置く。",
+    "trigger": "【カラー】BP3500以下の相手のフロントLのキャラを1枚選び、手札に戻す。",
+    "triggerType": "カラー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-053",
+    "uniqueId": "570159:UA59BT/UPD-1-053",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-053",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-053.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-053.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-053_p1",
+        "label": "R★ / P1",
+        "rarity": "R★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-053_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-054",
+    "cardName": "メジロドーベル",
+    "furigana": "めじろどーべる",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 3000,
+    "features": [
+      "メジロ家"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【退場時】自分の場のカードに「メジロ家」以外の特徴がない場合、カードを1枚引く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-054",
+    "uniqueId": "570159:UA59BT/UPD-1-054",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-054",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-054.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-054.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-054_p1",
+        "label": "C★ / P1",
+        "rarity": "C★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-054_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2526",
+        "updatedAt": "2026.12.04",
+        "question": "自分の場に特徴を持たないカードがあった場合「メジロ家」以外の特徴がない場合」の条件を満たしますか？",
+        "answer": "はい、満たします。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-055",
+    "cardName": "メジロパーマー",
+    "furigana": "めじろぱーまー",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 2000,
+    "features": [
+      "メジロ家"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】このキャラを退場させてもよい。そうした場合、カードを2枚引く。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-055",
+    "uniqueId": "570159:UA59BT/UPD-1-055",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-055",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-055.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-055.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-055_p1",
+        "label": "C★ / P1",
+        "rarity": "C★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-055_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-056",
+    "cardName": "メジロブライト",
+    "furigana": "めじろぶらいと",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": "4000±",
+    "features": [
+      "メジロ家"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "自分の手札が5枚以下の場合、このキャラはBP-2000。【登場時】APを1支払ってもよい。そうした場合、このキャラをアクティブにし、カードを2枚引き、自分の手札を1枚場外か、自分の山札の下に置く。【アタック時】このキャラは次の自分のターン開始時まで、【インパクト無効】を得る。自分の場のキャラを1枚まで選び、このターン中、BP+1000。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-056",
+    "uniqueId": "570159:UA59BT/UPD-1-056",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-056",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-056.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-056.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-056_p1",
+        "label": "U★ / P1",
+        "rarity": "U★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-056_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-057",
+    "cardName": "メジロマックイーン",
+    "furigana": "めじろまっくいーん",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1500,
+    "features": [
+      "メジロ家"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "-",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-057",
+    "uniqueId": "570159:UA59BT/UPD-1-057",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-057",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-057.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-057.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-058",
+    "cardName": "メジロマックイーン",
+    "furigana": "めじろまっくいーん",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 1,
+    "ap": 1,
+    "bp": "2500-",
+    "features": [
+      "メジロ家"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "自分の手札が5枚以下の場合、このキャラはBP-2000。【起動メイン】【レストにする】自分の手札が6枚以上ある場合のみ発動できる。自分の場の他のキャラを1枚選び、このターン中、BP+1000。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-058",
+    "uniqueId": "570159:UA59BT/UPD-1-058",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-058",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-058.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-058.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-058_p1",
+        "label": "U★ / P1",
+        "rarity": "U★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-058_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-059",
+    "cardName": "メジロマックイーン",
+    "furigana": "めじろまっくいーん",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": "4000-",
+    "features": [
+      "メジロ家"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "自分の手札が5枚以下の場合、このキャラはBP-2000。【登場時】自分の場のカードに「メジロ家」以外の特徴がない場合、自分の山札の下から3枚見て、1枚まで手札に加える。残りを望む順で山札の下に置く。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-059",
+    "uniqueId": "570159:UA59BT/UPD-1-059",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-059",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-059.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-059.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-059_p1",
+        "label": "R★ / P1",
+        "rarity": "R★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-059_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2527",
+        "updatedAt": "2026.12.04",
+        "question": "自分の場に特徴を持たないカードがあった場合「メジロ家」以外の特徴がない場合」の条件を満たしますか？",
+        "answer": "はい、満たします。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-060",
+    "cardName": "メジロマックイーン",
+    "furigana": "めじろまっくいーん",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 4000,
+    "features": [
+      "メジロ家"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "自分の手札が5枚以下の場合、このキャラはアタックもブロックもできない。【レイド】〈メジロマックイーン〉アクティブにし、フロントLに移動できる【登場時】自分の山札の下から2枚見て、必要エナジーが4以下で消費APが1の青のキャラカードを1枚まで自分の場にレストで登場させる。残りを望む順で山札の下に置く。",
+    "trigger": "【レイド】このカードを手札に加えるか、必要エナジーを満たしている場合、レイドさせる。",
+    "triggerType": "レイド",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-060",
+    "uniqueId": "570159:UA59BT/UPD-1-060",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-060",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-060.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-060.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-060_p1",
+        "label": "SR★★ / P1",
+        "rarity": "SR★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-060_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-061",
+    "cardName": "メジロライアン",
+    "furigana": "めじろらいあん",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1000,
+    "features": [
+      "メジロ家"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青+",
+        "count": 2
+      }
+    ],
+    "effectText": "【起動メイン】【レストにする】【ターン1】このキャラはこのターン中、発生エナジー+【青】と「メインフェイズ終了時、このキャラを退場させる。」を得る。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-061",
+    "uniqueId": "570159:UA59BT/UPD-1-061",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-061",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-061.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-061.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-061_p1",
+        "label": "C★ / P1",
+        "rarity": "C★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-061_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-062",
+    "cardName": "三女神像",
+    "furigana": "さんめがみぞう",
+    "rarity": "C",
+    "cardType": "フィールド",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】カードを1枚引く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-062",
+    "uniqueId": "570159:UA59BT/UPD-1-062",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-062",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-062.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-062.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-063",
+    "cardName": "受け継がれた想い",
+    "furigana": "うけつがれたおもい",
+    "rarity": "C",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "カードを2枚引き、自分の手札を1枚自分の山札の下に置く。自分の場のキャラを2枚まで選び、このターン中、BP+1000。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-063",
+    "uniqueId": "570159:UA59BT/UPD-1-063",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-063",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-063.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-063.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-064",
+    "cardName": "乙名史 悦子",
+    "furigana": "おとなし えつこ",
+    "rarity": "U",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "自分のAPカードを2枚まで選び、アクティブにする。",
+    "trigger": "【ファイナル】自分のライフが無い場合、自分の山札の上から1枚を自分のライフエリアに置く。",
+    "triggerType": "ファイナル",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-064",
+    "uniqueId": "570159:UA59BT/UPD-1-064",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-064",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-064.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-064.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-065",
+    "cardName": "絶対皇帝",
+    "furigana": "ぜったいこうてい",
+    "rarity": "U",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 5,
+    "ap": 2,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "自分の場に〈シンボリルドルフ〉がある場合、手札にあるこのカードの消費APを-1する。相手のフロントLのキャラを1枚まで選び、相手の山札の下に置く。",
+    "trigger": "【スペシャル】相手のフロントLのキャラを1枚選び、退場させる。",
+    "triggerType": "スペシャル",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-065",
+    "uniqueId": "570159:UA59BT/UPD-1-065",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-065",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-065.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-065.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-066",
+    "cardName": "チームのエース",
+    "furigana": "ちーむのえーす",
+    "rarity": "U",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "BP5000以下の相手のフロントLのキャラを1枚選び、『手札に戻す』。自分の場に〈メジロマックイーン〉がある場合、『退場させる』に代えてもよい。",
+    "trigger": "【スペシャル】相手のフロントLのキャラを1枚選び、退場させる。",
+    "triggerType": "スペシャル",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-066",
+    "uniqueId": "570159:UA59BT/UPD-1-066",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-066",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-066.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-066.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-067",
+    "cardName": "夢は掲げるものなのだっ！",
+    "furigana": "ゆめはかかげるものなのだっ",
+    "rarity": "C",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "自分の山札の下から1枚を公開し『手札に加える』。公開したカードが消費APが1の青の〈トウカイテイオー〉の場合、『自分の場にレストで登場させ、そのキャラはこのターン中、BP+1000』に代えてもよい。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-067",
+    "uniqueId": "570159:UA59BT/UPD-1-067",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-067",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-067.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-067.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-068",
+    "cardName": "アグネスタキオン",
+    "furigana": "あぐねすたきおん",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】このキャラを退場させてもよい。そうした場合、カードを1枚引く。【退場時】自分の山札の上から4枚見て、【レイド】を持つ緑のカードを1枚まで公開し手札に加える。残りを望む順で山札の下に置く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-068",
+    "uniqueId": "570159:UA59BT/UPD-1-068",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-068",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-068.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-068.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-068_p1",
+        "label": "R★★ / P1",
+        "rarity": "R★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-068_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-069",
+    "cardName": "ウオッカ",
+    "furigana": "うおっか",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": "1000+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【自分のターン中】自分の場に〈ダイワスカーレット〉がある場合、このキャラはBP+2000。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-069",
+    "uniqueId": "570159:UA59BT/UPD-1-069",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-069",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-069.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-069.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-070",
+    "cardName": "ウオッカ",
+    "furigana": "うおっか",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 1,
+    "ap": 1,
+    "bp": 2000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "自分の場に〈ダイワスカーレット〉がある場合、このキャラはレイド状態のキャラにブロックされない。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-070",
+    "uniqueId": "570159:UA59BT/UPD-1-070",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-070",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-070.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-070.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-071",
+    "cardName": "ウオッカ",
+    "furigana": "うおっか",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 3000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑緑",
+        "count": 3
+      }
+    ],
+    "effectText": "【レイド】〈ウオッカ〉アクティブにし、フロントLに移動できる【登場時】自分の山札の上から5枚見て、キャラカードを1枚まで公開し手札に加える。残りを望む順で山札の下に置く。自分の手札から必要エナジーが2以下で消費APが1の緑のキャラカードを1枚まで自分の場にレストで登場させる。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-071",
+    "uniqueId": "570159:UA59BT/UPD-1-071",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-071",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-071.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-071.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2529",
+        "updatedAt": "2026.12.04",
+        "question": "このターン中にダイワスカーレットを使用した後に、このカードをレイドしました。\nこのカードの効果で「UPD-1-072　ウオッカ」は登場させられますか？",
+        "answer": "はい、登場させられます。レイドしているので、直前に手札から使用したカードは「UPD-1-071　ウオッカ」となっており、「UPD-1-072　ウオッカ」の消費APは1です。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-072",
+    "cardName": "ウオッカ",
+    "furigana": "うおっか",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 3000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "このターン中に自分が直前に手札から使用したカードが必要エナジーが3以上の〈ダイワスカーレット〉の場合、手札にあるこのカードの消費APを-1する。",
+    "trigger": "【カラー】自分の手札から必要エナジーが2以下で消費APが1の緑のキャラカードを1枚自分の場にアクティブで登場させる。",
+    "triggerType": "カラー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-072",
+    "uniqueId": "570159:UA59BT/UPD-1-072",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-072",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-072.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-072.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-073",
+    "cardName": "ウオッカ",
+    "furigana": "うおっか",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 2,
+    "bp": "4000+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "このターン中に自分が直前に手札から使用したカードが〈ダイワスカーレット〉の場合、手札にあるこのカードの消費APを『-1』する。その〈ダイワスカーレット〉がレイドしていた場合、『-2』に代わる。【レイド】〈ウオッカ〉アクティブにし、フロントLに移動できる【自分のターン中】このキャラはBP+1000と【インパクト（1）】を得る。【登場時】自分の場のキャラを1枚まで選び、このターン中、「このキャラはBP3000以下のキャラにブロックされない。」を与える。",
+    "trigger": "【レイド】このカードを手札に加えるか、必要エナジーを満たしている場合、レイドさせる。",
+    "triggerType": "レイド",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-073",
+    "uniqueId": "570159:UA59BT/UPD-1-073",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-073",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-073.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-073.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-073_p1",
+        "label": "SR★★ / P1",
+        "rarity": "SR★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-073_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-074",
+    "cardName": "エルコンドルパサー",
+    "furigana": "えるこんどるぱさー",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "自分のフロントLにキャラが4枚以上ある場合、このキャラは【インパクト（1）】を得る。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-074",
+    "uniqueId": "570159:UA59BT/UPD-1-074",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-074",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-074.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-074.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-074_p1",
+        "label": "R★★ / P1",
+        "rarity": "R★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-074_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-075",
+    "cardName": "キングヘイロー",
+    "furigana": "きんぐへいろー",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【エナジーLにある場合】自分のアタックフェイズ終了時、このキャラをフロントLに移動させてもよい。【退場時】相手のフロントLのキャラを1枚まで選び、レストにする。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-075",
+    "uniqueId": "570159:UA59BT/UPD-1-075",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-075",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-075.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-075.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-075_p1",
+        "label": "C★★ / P1",
+        "rarity": "C★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-075_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2528",
+        "updatedAt": "2026.12.04",
+        "question": "移動させる時にそのラインに空きがない場合どうなりますか？",
+        "answer": "移動させる時にそのラインに空きがない場合、カードを1枚選んでリムーブエリアに置いてから移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-076",
+    "cardName": "グラスワンダー",
+    "furigana": "ぐらすわんだー",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑+",
+        "count": 2
+      }
+    ],
+    "effectText": "【起動メイン】【レストにする】【ターン1】このキャラはこのターン中、発生エナジー+【緑】と「メインフェイズ終了時、このキャラを退場させる。」を得る。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-076",
+    "uniqueId": "570159:UA59BT/UPD-1-076",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-076",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-076.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-076.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-076_p1",
+        "label": "C★★ / P1",
+        "rarity": "C★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-076_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-077",
+    "cardName": "ゴールドシップ",
+    "furigana": "ごーるどしっぷ",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑緑",
+        "count": 3
+      }
+    ],
+    "effectText": "【登場時】カードを1枚引き、自分の手札を1枚場外に置く。【起動メイン】【エナジーLにある場合】【レストにする】【手札を1枚場外に置く】【ターン1】自分のエナジーLの他のキャラを望む枚数フロントLに移動させる。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-077",
+    "uniqueId": "570159:UA59BT/UPD-1-077",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-077",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-077.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-077.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-077_p1",
+        "label": "U★ / P1",
+        "rarity": "U★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-077_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2530",
+        "updatedAt": "2026.12.04",
+        "question": "移動させる時にそのラインに空きがない場合どうなりますか？",
+        "answer": "移動させる時にそのラインに空きがない場合、移動させる枚数分、カードを選んでリムーブエリアに置いてから移動するキャラクターを同時に移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-078",
+    "cardName": "サイレンススズカ",
+    "furigana": "さいれんすすずか",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "自分の場にカードが1枚もない場合、手札にあるこのカードの必要エナジーを【緑×2】減らす。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-078",
+    "uniqueId": "570159:UA59BT/UPD-1-078",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-078",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-078.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-078.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-079",
+    "cardName": "サイレンススズカ",
+    "furigana": "さいれんすすずか",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "-",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-079",
+    "uniqueId": "570159:UA59BT/UPD-1-079",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-079",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-079.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-079.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-080",
+    "cardName": "サイレンススズカ",
+    "furigana": "さいれんすすずか",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 1,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "+",
+        "count": 1
+      }
+    ],
+    "effectText": "自分のフロントLに〈サイレンススズカ〉以外のカードがない場合、このキャラは発生エナジー+【緑】と「このキャラはフロントLでもエナジーを発生させる。」を得る。",
+    "trigger": "【カラー】自分の手札から必要エナジーが2以下で消費APが1の緑のキャラカードを1枚自分の場にアクティブで登場させる。",
+    "triggerType": "カラー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-080",
+    "uniqueId": "570159:UA59BT/UPD-1-080",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-080",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-080.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-080.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-080_p1",
+        "label": "R★ / P1",
+        "rarity": "R★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-080_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2531",
+        "updatedAt": "2026.12.04",
+        "question": "自分のフロントLにカードがない場合「自分のフロントLに〈サイレンススズカ〉以外のカードがない場合」を満たしますか？",
+        "answer": "はい、満たします。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-081",
+    "cardName": "サイレンススズカ",
+    "furigana": "さいれんすすずか",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "+",
+        "count": 1
+      }
+    ],
+    "effectText": "【レイド】〈サイレンススズカ〉アクティブにし、フロントLに移動できる【フロントLにある場合】元々の発生エナジーが0の自分の場のカード全ては、発生エナジー+【緑】と「このキャラはフロントLでもエナジーを発生させる。」を得る。【退場時】このキャラのレイド元を1枚まで自分の場にレストで登場させる。",
+    "trigger": "【レイド】このカードを手札に加えるか、必要エナジーを満たしている場合、レイドさせる。",
+    "triggerType": "レイド",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-081",
+    "uniqueId": "570159:UA59BT/UPD-1-081",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-081",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-081.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-081.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-081_p1",
+        "label": "SR★★ / P1",
+        "rarity": "SR★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-081_p1.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-081_p2",
+        "label": "SR★★★ / P2",
+        "rarity": "SR★★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-081_p2.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2532",
+        "updatedAt": "2026.12.04",
+        "question": "「元々の発生エナジー」とは何ですか？",
+        "answer": "そのカードの右下に記載されている発生エナジーのことです。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      },
+      {
+        "id": "Q2533",
+        "updatedAt": "2026.12.04",
+        "question": "レイド状態のこのキャラクターがフロントLに2枚ある場合、元々の発生エナジーが0の自分の場のカード全ては、緑の発生エナジーが2増えている状態になりますか？",
+        "answer": "はい、なります。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-082",
+    "cardName": "スペシャルウィーク",
+    "furigana": "すぺしゃるうぃーく",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "-",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-082",
+    "uniqueId": "570159:UA59BT/UPD-1-082",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-082",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-082.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-082.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-083",
+    "cardName": "スペシャルウィーク",
+    "furigana": "すぺしゃるうぃーく",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑+",
+        "count": 2
+      }
+    ],
+    "effectText": "このキャラがアクティブの場合、このキャラの発生エナジー+【緑】。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-083",
+    "uniqueId": "570159:UA59BT/UPD-1-083",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-083",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-083.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-083.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-084",
+    "cardName": "スペシャルウィーク",
+    "furigana": "すぺしゃるうぃーく",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": "2500+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "このキャラが移動した時、自分の場のキャラを1枚まで選び、このターン中、BP+1500。【起動メイン】【手札を1枚場外に置く】【ターン1】このキャラがアクティブの場合のみ発動できる。このキャラを別のラインに移動させる。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-084",
+    "uniqueId": "570159:UA59BT/UPD-1-084",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-084",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-084.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-084.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-084_p1",
+        "label": "R★ / P1",
+        "rarity": "R★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-084_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2534",
+        "updatedAt": "2026.12.04",
+        "question": "移動させる時にそのラインに空きがない場合どうなりますか？",
+        "answer": "移動させる時にそのラインに空きがない場合、カードを1枚選んでリムーブエリアに置いてから移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-085",
+    "cardName": "スペシャルウィーク",
+    "furigana": "すぺしゃるうぃーく",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "このキャラはエナジーLからアタックできる。【登場時】【エナジーLにある場合】自分のエナジーが7以上ある場合、このキャラをアクティブにする。【アタック時】【エナジーLにある場合】必要エナジーが3以下の自分のフロントLのキャラを1枚選び、このキャラと位置を入れ替えてもよい。入れ替えない場合、このキャラをフロントLに移動させる。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-085",
+    "uniqueId": "570159:UA59BT/UPD-1-085",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-085",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-085.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-085.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-085_p1",
+        "label": "SR★★ / P1",
+        "rarity": "SR★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-085_p1.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-085_p2",
+        "label": "SR★★★ / P2",
+        "rarity": "SR★★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-085_p2.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2535",
+        "updatedAt": "2026.12.04",
+        "question": "移動させる時にそのラインに空きがない場合どうなりますか？",
+        "answer": "移動させる時にそのラインに空きがない場合、カードを1枚選んでリムーブエリアに置いてから移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-086",
+    "cardName": "セイウンスカイ",
+    "furigana": "せいうんすかい",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】カードを1枚引き、自分の手札を1枚場外に置く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-086",
+    "uniqueId": "570159:UA59BT/UPD-1-086",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-086",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-086.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-086.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-086_p1",
+        "label": "U★★ / P1",
+        "rarity": "U★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-086_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-087",
+    "cardName": "タイキシャトル",
+    "furigana": "たいきしゃとる",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": "2500+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【ステップ】（自分の移動フェイズにフロントLからエナジーLへ移動できる）【登場時】自分の場のキャラを1枚まで選び、『このターン中』、BP+2000。このキャラがフロントLにある場合、『次の自分のターン開始時まで』に代わる。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-087",
+    "uniqueId": "570159:UA59BT/UPD-1-087",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-087",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-087.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-087.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-087_p1",
+        "label": "U★ / P1",
+        "rarity": "U★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-087_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-088",
+    "cardName": "ダイワスカーレット",
+    "furigana": "だいわすかーれっと",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 2000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "-",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-088",
+    "uniqueId": "570159:UA59BT/UPD-1-088",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-088",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-088.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-088.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-089",
+    "cardName": "ダイワスカーレット",
+    "furigana": "だいわすかーれっと",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 1,
+    "ap": 1,
+    "bp": 1500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】自分の場の他のキャラを1枚まで選び、このターン中、BP+1000。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-089",
+    "uniqueId": "570159:UA59BT/UPD-1-089",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-089",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-089.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-089.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-090",
+    "cardName": "ダイワスカーレット",
+    "furigana": "だいわすかーれっと",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": "3000+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【レイド】〈ダイワスカーレット〉アクティブにし、フロントLに移動できる【インパクト無効】（このキャラとバトルをしたキャラはこのバトル中、インパクトを失う）【登場時】このターン中に自分がこのカードの直前に手札から使用したカードが〈ウオッカ〉の場合、カードを1枚引く。【アタック時】自分の場のキャラ全ては、このターン中、BP+1000。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-090",
+    "uniqueId": "570159:UA59BT/UPD-1-090",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-090",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-090.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-090.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-091",
+    "cardName": "ダイワスカーレット",
+    "furigana": "だいわすかーれっと",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 3000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑緑",
+        "count": 3
+      }
+    ],
+    "effectText": "【登場時】このターン中に自分がこのカードの直前に手札から使用したカードが〈ウオッカ〉の場合、カードを1枚引く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-091",
+    "uniqueId": "570159:UA59BT/UPD-1-091",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-091",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-091.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-091.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-092",
+    "cardName": "ダイワスカーレット",
+    "furigana": "だいわすかーれっと",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 2,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "このターン中に自分が直前に手札から使用したカードが〈ウオッカ〉の場合、手札にあるこのカードの消費APを『-1』する。その〈ウオッカ〉がレイドしていた場合、『-2』に代わる。【レイド】〈ダイワスカーレット〉アクティブにし、フロントLに移動できる【登場時】カードを2枚引き、自分の手札を1枚場外に置く。自分の場のキャラを1枚まで選び、このターン中、「このキャラはBP4000以上のキャラにブロックされない。」を与える。",
+    "trigger": "【レイド】このカードを手札に加えるか、必要エナジーを満たしている場合、レイドさせる。",
+    "triggerType": "レイド",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-092",
+    "uniqueId": "570159:UA59BT/UPD-1-092",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-092",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-092.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-092.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-092_p1",
+        "label": "SR★★ / P1",
+        "rarity": "SR★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-092_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-093",
+    "cardName": "タニノギムレット",
+    "furigana": "たにのぎむれっと",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 1,
+    "ap": 1,
+    "bp": "1500+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【インパクト無効】（このキャラとバトルをしたキャラはこのバトル中、インパクトを失う）【自分のターン中】自分のフロントLに必要エナジーが3以下の他のキャラが2枚以上ある場合、このキャラはBP+1500。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-093",
+    "uniqueId": "570159:UA59BT/UPD-1-093",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-093",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-093.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-093.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-093_p1",
+        "label": "U★★ / P1",
+        "rarity": "U★★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-093_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-094",
+    "cardName": "マチカネフクキタル",
+    "furigana": "まちかねふくきたる",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑緑",
+        "count": 3
+      }
+    ],
+    "effectText": "【登場時】自分の山札の上から3枚見て、山札の上と下に望む枚数ずつ望む順で置く。その後、自分のエナジーが7以上ある場合、カードを1枚引く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-094",
+    "uniqueId": "570159:UA59BT/UPD-1-094",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-094",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-094.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-094.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-094_p1",
+        "label": "C★ / P1",
+        "rarity": "C★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-094_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-095",
+    "cardName": "エアグルーヴ",
+    "furigana": "えあぐるーゔ",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": "4000+",
+    "features": [
+      "生徒会"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【インパクト無効】（このキャラとバトルをしたキャラはこのバトル中、インパクトを失う）【起動メイン】【ターン1】自分のエナジーが7以上ある場合のみ発動できる。自分の場のキャラを1枚選び、このターン中、BP+1500。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-095",
+    "uniqueId": "570159:UA59BT/UPD-1-095",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-095",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-095.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-095.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-096",
+    "cardName": "異次元の逃亡者",
+    "furigana": "いじげんのとうぼうしゃ",
+    "rarity": "C",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "『カードを1枚引く。自分の場のキャラを1枚まで選び』、このターン中、「このキャラはBP4000以上のキャラにブロックされない。」を与える。自分のエナジーが7以上の場合、『カードを2枚引く。自分の場のキャラを2枚まで選び』に代わる。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-096",
+    "uniqueId": "570159:UA59BT/UPD-1-096",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-096",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-096.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-096.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-097",
+    "cardName": "先頭の景色は譲らない…！",
+    "furigana": "せんとうのけしきはゆずらない",
+    "rarity": "U",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "自分のフロントLのキャラを1枚まで選び、エナジーLに移動させる。自分の場外から必要エナジーが3以下で消費APが1の緑の〈サイレンススズカ〉を1枚まで、自分の場にアクティブで登場させるかレイドさせる。自分のフロントLに〈サイレンススズカ〉以外のキャラがない場合、自分の場のキャラを1枚まで選び、このターン中、「このキャラはBP4000以上のキャラにブロックされない。」を与える。",
+    "trigger": "【スペシャル】相手のフロントLのキャラを1枚選び、退場させる。",
+    "triggerType": "スペシャル",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-097",
+    "uniqueId": "570159:UA59BT/UPD-1-097",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-097",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-097.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-097.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2536",
+        "updatedAt": "2026.12.04",
+        "question": "自分のフロントLにカードがない場合「自分のフロントLに〈サイレンススズカ〉以外のカードがない場合」を満たしますか？",
+        "answer": "はい、満たします。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      },
+      {
+        "id": "Q2537",
+        "updatedAt": "2026.12.04",
+        "question": "移動させる時にそのラインに空きがない場合どうなりますか？",
+        "answer": "移動させる時にそのラインに空きがない場合、カードを1枚選んでリムーブエリアに置いてから移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-098",
+    "cardName": "努力は裏切らない！",
+    "furigana": "どりょくはうらぎらない",
+    "rarity": "U",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 2,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "このカードは自分の場に〈ダイワスカーレット〉がある場合のみ使用できる。このターン中に自分が直前に手札から使用したカードが〈ウオッカ〉の場合、手札にあるこのカードの消費APを『-1』する。その〈ウオッカ〉がレイドしていた場合、『-2』に代わる。BP5000以下の相手のフロントLのキャラを1枚選び、退場させる。",
+    "trigger": "【スペシャル】相手のフロントLのキャラを1枚選び、退場させる。",
+    "triggerType": "スペシャル",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-098",
+    "uniqueId": "570159:UA59BT/UPD-1-098",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-098",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-098.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-098.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-099",
+    "cardName": "駿川 たづな",
+    "furigana": "はやかわ たづな",
+    "rarity": "U",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "自分のAPカードを2枚まで選び、アクティブにする。",
+    "trigger": "【ファイナル】自分のライフが無い場合、自分の山札の上から1枚を自分のライフエリアに置く。",
+    "triggerType": "ファイナル",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-099",
+    "uniqueId": "570159:UA59BT/UPD-1-099",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-099",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-099.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-099.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-100",
+    "cardName": "ロード・オブ・ウオッカ",
+    "furigana": "ろーど おぶ うおっか",
+    "rarity": "U",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "自分はこのターン中、「自分のキャラがレイドした時、カードを1枚引き、レイドしたそのキャラはこのターン中、BP+1000。」を得る。自分の場に〈ウオッカ〉がある場合、カードを1枚引く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-100",
+    "uniqueId": "570159:UA59BT/UPD-1-100",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-100",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-100.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-100.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2538",
+        "updatedAt": "2026.12.04",
+        "question": "自分のキャラがレイドした後にこのカードを使用した場合、このターン中にレイドしたキャラクターの枚数分、カードを1枚引け、レイドしていたキャラは「このターン中、BP+1000。」を得ることはできますか？",
+        "answer": "いいえ、できません。このカードを使用した後に自分のキャラクターがレイドする必要があります。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59BT"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP01",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP01",
+    "uniqueId": "570159:UA59BT/UPD-1-AP01",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP01",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP01.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP01.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-AP01_p1",
+        "label": "パラレル / P1",
+        "rarity": "",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP01_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP02",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP02",
+    "uniqueId": "570159:UA59BT/UPD-1-AP02",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP02",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP02.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP02.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-AP02_p1",
+        "label": "パラレル / P1",
+        "rarity": "",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP02_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP03",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP03",
+    "uniqueId": "570159:UA59BT/UPD-1-AP03",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP03",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP03.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP03.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-AP03_p1",
+        "label": "パラレル / P1",
+        "rarity": "",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP03_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP04",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP04",
+    "uniqueId": "570159:UA59BT/UPD-1-AP04",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP04",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP04.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP04.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-AP04_p1",
+        "label": "パラレル / P1",
+        "rarity": "",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP04_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP05",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP05",
+    "uniqueId": "570159:UA59BT/UPD-1-AP05",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP05",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP05.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP05.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-AP05_p1",
+        "label": "パラレル / P1",
+        "rarity": "",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP05_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP06",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP06",
+    "uniqueId": "570159:UA59BT/UPD-1-AP06",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP06",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP06.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP06.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-AP06_p1",
+        "label": "パラレル / P1",
+        "rarity": "",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP06_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP07",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP07",
+    "uniqueId": "570159:UA59BT/UPD-1-AP07",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP07",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP07.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP07.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-AP07_p1",
+        "label": "パラレル / P1",
+        "rarity": "",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP07_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP08",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP08",
+    "uniqueId": "570159:UA59BT/UPD-1-AP08",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP08",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP08.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP08.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-AP08_p1",
+        "label": "パラレル / P1",
+        "rarity": "",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP08_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP09",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP09",
+    "uniqueId": "570159:UA59BT/UPD-1-AP09",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP09",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP09.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP09.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-AP09_p1",
+        "label": "パラレル / P1",
+        "rarity": "",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP09_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP10",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP10",
+    "uniqueId": "570159:UA59BT/UPD-1-AP10",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP10",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP10.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP10.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-AP10_p1",
+        "label": "パラレル / P1",
+        "rarity": "",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP10_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP11",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP11",
+    "uniqueId": "570159:UA59BT/UPD-1-AP11",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP11",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP11.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP11.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-AP11_p1",
+        "label": "パラレル / P1",
+        "rarity": "",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP11_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP12",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP12",
+    "uniqueId": "570159:UA59BT/UPD-1-AP12",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP12",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP12.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP12.webp"
+      },
+      {
+        "id": "UA59BT/UPD-1-AP12_p1",
+        "label": "パラレル / P1",
+        "rarity": "",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP12_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59BT/UPD-1-AP13",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59BT】",
+    "productCode": "UA59BT",
+    "seriesCode": "570159",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59BT/UPD-1-AP13",
+    "uniqueId": "570159:UA59BT/UPD-1-AP13",
+    "variants": [
+      {
+        "id": "UA59BT/UPD-1-AP13",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59BT_UPD-1-AP13.png?v9",
+        "imagePath": "CardsWebP/UA59BT/UA59BT_UPD-1-AP13.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-074",
+    "cardName": "エルコンドルパサー",
+    "furigana": "えるこんどるぱさー",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "自分のフロントLにキャラが4枚以上ある場合、このキャラは【インパクト（1）】を得る。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-074",
+    "uniqueId": "570059:UA59ST/UPD-1-074",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-074",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-074.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-074.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-075",
+    "cardName": "キングヘイロー",
+    "furigana": "きんぐへいろー",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【エナジーLにある場合】自分のアタックフェイズ終了時、このキャラをフロントLに移動させてもよい。【退場時】相手のフロントLのキャラを1枚まで選び、レストにする。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-075",
+    "uniqueId": "570059:UA59ST/UPD-1-075",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-075",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-075.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-075.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-076",
+    "cardName": "グラスワンダー",
+    "furigana": "ぐらすわんだー",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑+",
+        "count": 2
+      }
+    ],
+    "effectText": "【起動メイン】【レストにする】【ターン1】このキャラはこのターン中、発生エナジー+【緑】と「メインフェイズ終了時、このキャラを退場させる。」を得る。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-076",
+    "uniqueId": "570059:UA59ST/UPD-1-076",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-076",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-076.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-076.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-078",
+    "cardName": "サイレンススズカ",
+    "furigana": "さいれんすすずか",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "自分の場にカードが1枚もない場合、手札にあるこのカードの必要エナジーを【緑×2】減らす。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-078",
+    "uniqueId": "570059:UA59ST/UPD-1-078",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-078",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-078.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-078.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-082",
+    "cardName": "スペシャルウィーク",
+    "furigana": "すぺしゃるうぃーく",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "-",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-082",
+    "uniqueId": "570059:UA59ST/UPD-1-082",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-082",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-082.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-082.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-083",
+    "cardName": "スペシャルウィーク",
+    "furigana": "すぺしゃるうぃーく",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑+",
+        "count": 2
+      }
+    ],
+    "effectText": "このキャラがアクティブの場合、このキャラの発生エナジー+【緑】。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-083",
+    "uniqueId": "570059:UA59ST/UPD-1-083",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-083",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-083.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-083.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-086",
+    "cardName": "セイウンスカイ",
+    "furigana": "せいうんすかい",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】カードを1枚引き、自分の手札を1枚場外に置く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-086",
+    "uniqueId": "570059:UA59ST/UPD-1-086",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-086",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-086.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-086.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-087",
+    "cardName": "タイキシャトル",
+    "furigana": "たいきしゃとる",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": "2500+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【ステップ】（自分の移動フェイズにフロントLからエナジーLへ移動できる）【登場時】自分の場のキャラを1枚まで選び、『このターン中』、BP+2000。このキャラがフロントLにある場合、『次の自分のターン開始時まで』に代わる。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-087",
+    "uniqueId": "570059:UA59ST/UPD-1-087",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-087",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-087.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-087.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-099",
+    "cardName": "駿川 たづな",
+    "furigana": "はやかわ たづな",
+    "rarity": "U",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "自分のAPカードを2枚まで選び、アクティブにする。",
+    "trigger": "【ファイナル】自分のライフが無い場合、自分の山札の上から1枚を自分のライフエリアに置く。",
+    "triggerType": "ファイナル",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-099",
+    "uniqueId": "570059:UA59ST/UPD-1-099",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-099",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-099.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-099.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-101",
+    "cardName": "エルコンドルパサー",
+    "furigana": "えるこんどるぱさー",
+    "rarity": "U",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 1,
+    "ap": 1,
+    "bp": 1500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑緑",
+        "count": 3
+      }
+    ],
+    "effectText": "【登場時】必要エナジーが1以下の自分の場の他のキャラを1枚手札に戻す。戻せない場合、このキャラを手札に戻す。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-101",
+    "uniqueId": "570059:UA59ST/UPD-1-101",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-101",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-101.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-101.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-102",
+    "cardName": "キングヘイロー",
+    "furigana": "きんぐへいろー",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 4,
+    "ap": 2,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【2回アタック】（このキャラがこのターン初めてアタックした時、アクティブにする）【退場時】相手のフロントLのキャラを1枚まで選び、レストにする。自分の手札を1枚場外に置いてもよい。そうした場合、このカードを自分の山札の上に置く。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-102",
+    "uniqueId": "570059:UA59ST/UPD-1-102",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-102",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-102.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-102.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-103",
+    "cardName": "グラスワンダー",
+    "furigana": "ぐらすわんだー",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】自分のフロントLにキャラが4枚以上ある場合、カードを1枚引く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-103",
+    "uniqueId": "570059:UA59ST/UPD-1-103",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-103",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-103.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-103.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-104",
+    "cardName": "サイレンススズカ",
+    "furigana": "さいれんすすずか",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "【登場時】このキャラをアクティブにする。〈サイレンススズカ〉のこの効果は1ターンに1回のみ発動する。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-104",
+    "uniqueId": "570059:UA59ST/UPD-1-104",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-104",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-104.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-104.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2539",
+        "updatedAt": "2026.12.04",
+        "question": "このカードの【登場時】を発動させた後、同じターンに2枚目のこのカードを登場させた場合、2枚目のこのカードは【登場時】を発動しますか？",
+        "answer": "いいえ、後から登場したこのカードの【登場時】は発動しません。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59ST"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-105",
+    "cardName": "スペシャルウィーク",
+    "furigana": "すぺしゃるうぃーく",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": "3000+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑緑",
+        "count": 3
+      }
+    ],
+    "effectText": "【自分のターン中】自分のフロントLにキャラが4枚以上ある場合、このキャラはBP+1000。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-105",
+    "uniqueId": "570059:UA59ST/UPD-1-105",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-105",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-105.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-105.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-106",
+    "cardName": "スペシャルウィーク",
+    "furigana": "すぺしゃるうぃーく",
+    "rarity": "SR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 5,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "【レイド】〈スペシャルウィーク〉アクティブにし、フロントLに移動できる【インパクト無効】（このキャラとバトルをしたキャラはこのバトル中、インパクトを失う）【登場時】自分の手札から必要エナジーが4以下で消費APが1の緑のキャラカードを1枚まで自分の場にレストで登場させる。自分のフロントLにキャラが4枚以上ある場合、カードを1枚引く。",
+    "trigger": "【レイド】このカードを手札に加えるか、必要エナジーを満たしている場合、レイドさせる。",
+    "triggerType": "レイド",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-106",
+    "uniqueId": "570059:UA59ST/UPD-1-106",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-106",
+        "label": "SR",
+        "rarity": "SR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-106.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-106.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-107",
+    "cardName": "セイウンスカイ",
+    "furigana": "せいうんすかい",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "【登場時】カードを2枚引く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-107",
+    "uniqueId": "570059:UA59ST/UPD-1-107",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-107",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-107.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-107.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-108",
+    "cardName": "トレセン学園",
+    "furigana": "とれせんがくえん",
+    "rarity": "C",
+    "cardType": "フィールド",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑緑",
+        "count": 3
+      }
+    ],
+    "effectText": "【起動メイン】【レストにする】【手札を1枚場外に置く】自分の場のキャラを1枚選び、このターン中、BP+1500。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-108",
+    "uniqueId": "570059:UA59ST/UPD-1-108",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-108",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-108.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-108.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-109",
+    "cardName": "みんなにとっての“日本一”",
+    "furigana": "みんなにとっての にっぽんいち",
+    "rarity": "U",
+    "cardType": "イベント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "『BP3000以下』の相手のフロントLのキャラを1枚選び、退場させる。自分の場に〈スペシャルウィーク〉がある場合、『BP5000以下』に代わる。",
+    "trigger": "【スペシャル】相手のフロントLのキャラを1枚選び、退場させる。",
+    "triggerType": "スペシャル",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-109",
+    "uniqueId": "570059:UA59ST/UPD-1-109",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-109",
+        "label": "U",
+        "rarity": "U",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-109.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-109.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-110",
+    "cardName": "タマモクロス",
+    "furigana": "たまもくろす",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【ステップ】（自分の移動フェイズにフロントLからエナジーLへ移動できる）【登場時】【退場時】自分の場の【ステップ】を持つ他のキャラを1枚まで選び、別のラインに移動させる。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-110",
+    "uniqueId": "570059:UA59ST/UPD-1-110",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-110",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-110.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-110.webp"
+      },
+      {
+        "id": "UA59ST/UPD-1-110_p1",
+        "label": "R★ / P1",
+        "rarity": "R★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-110_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2540",
+        "updatedAt": "2026.12.04",
+        "question": "移動させる時にそのラインに空きがない場合どうなりますか？",
+        "answer": "移動させる時にそのラインに空きがない場合、カードを1枚選んでリムーブエリアに置いてから移動させます。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59ST"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-111",
+    "cardName": "ライスシャワー",
+    "furigana": "らいすしゃわー",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "黄"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": "3500+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "黄",
+        "count": 1
+      }
+    ],
+    "effectText": "【起動メイン】【ターン1】自分の手札を2枚場外に置くか、自分のフロントLのアクティブの他のキャラを1枚レストにする。そうした場合、このキャラはこのターン中、【2回アタック】（このキャラがこのターン初めてアタックした時、アクティブにする）を得る。【アタック時】このターン中に自分の効果で自分の手札を2枚以上場外に置いている場合、自分の場のキャラを1枚まで選び、このターン中、BP+1000。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-111",
+    "uniqueId": "570059:UA59ST/UPD-1-111",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-111",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-111.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-111.webp"
+      },
+      {
+        "id": "UA59ST/UPD-1-111_p1",
+        "label": "R★ / P1",
+        "rarity": "R★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-111_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-112",
+    "cardName": "トウカイテイオー",
+    "furigana": "とうかいていおー",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 1,
+    "ap": 1,
+    "bp": 2000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】自分の山札の上から2枚見て、必要エナジーが3以下のキャラカードと必要エナジーが4以上のキャラカードをそれぞれ1枚まで公開し手札に加える。残りを望む順で山札の下に置く。手札に加えた場合、その枚数分自分の手札を場外に置く。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-112",
+    "uniqueId": "570059:UA59ST/UPD-1-112",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-112",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-112.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-112.webp"
+      },
+      {
+        "id": "UA59ST/UPD-1-112_p1",
+        "label": "R★ / P1",
+        "rarity": "R★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-112_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-113",
+    "cardName": "メジロマックイーン",
+    "furigana": "めじろまっくいーん",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": 3000,
+    "features": [
+      "メジロ家"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青青",
+        "count": 3
+      }
+    ],
+    "effectText": "【登場時】自分の場のカードに「メジロ家」以外の特徴がない場合、自分の山札の上か下からカードを1枚引く。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-113",
+    "uniqueId": "570059:UA59ST/UPD-1-113",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-113",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-113.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-113.webp"
+      },
+      {
+        "id": "UA59ST/UPD-1-113_p1",
+        "label": "R★ / P1",
+        "rarity": "R★",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/comingsoon.png?v",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-113_p1.webp"
+      }
+    ],
+    "qa": [
+      {
+        "id": "Q2541",
+        "updatedAt": "2026.12.04",
+        "question": "自分の場に特徴を持たないカードがあった場合「メジロ家」以外の特徴がない場合」の条件を満たしますか？",
+        "answer": "はい、満たします。",
+        "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=UA59ST"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UA59ST/UPD-1-AP01",
+    "cardName": "アクションポイントカード(ウマ娘 プリティーダービー)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "ウマ娘 プリティーダービー【UA59ST】",
+    "productCode": "UA59ST",
+    "seriesCode": "570059",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UA59ST/UPD-1-AP01",
+    "uniqueId": "570059:UA59ST/UPD-1-AP01",
+    "variants": [
+      {
+        "id": "UA59ST/UPD-1-AP01",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UA59ST_UPD-1-AP01.png?v9",
+        "imagePath": "CardsWebP/UA59ST/UA59ST_UPD-1-AP01.webp"
       }
     ]
   },
