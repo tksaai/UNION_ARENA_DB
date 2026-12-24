@@ -378088,6 +378088,126 @@
     ]
   },
   {
+    "cardNumber": "UAPR/ICG-1-037",
+    "cardName": "北大路 さつき",
+    "furigana": "きたおおじ さつき",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "いちご100％",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "赤"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": "2000+",
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "赤",
+        "count": 1
+      }
+    ],
+    "effectText": "【アタック時】このターン中に〈北大路 さつき〉が3回以上アタックしている場合、このキャラはこのターン中、BP+1000。",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/ICG-1-037",
+    "uniqueId": "570901:UAPR/ICG-1-037",
+    "variants": [
+      {
+        "id": "UAPR/ICG-1-037",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_ICG-1-037.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_ICG-1-037.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/ICG-1-063",
+    "cardName": "西野 つかさ",
+    "furigana": "にしの つかさ",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "いちご100％",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "赤"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 3000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "赤",
+        "count": 1
+      }
+    ],
+    "effectText": "【登場時】このキャラが山札から登場していた場合、自分の場の他の〈西野 つかさ〉を1枚まで選び、このターン中、BP+1000と「このキャラはBP4000以上のキャラにブロックされない。」を与える。",
+    "trigger": "【ドロー】カードを1枚引く。",
+    "triggerType": "ドロー",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/ICG-1-063",
+    "uniqueId": "570901:UAPR/ICG-1-063",
+    "variants": [
+      {
+        "id": "UAPR/ICG-1-063",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_ICG-1-063.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_ICG-1-063.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/ICG-1-076",
+    "cardName": "いちご100%",
+    "furigana": "いちごひゃくぱーせんと",
+    "rarity": "UR",
+    "cardType": "イベント",
+    "title": "いちご100％",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "赤"
+    ],
+    "needEnergy": 3,
+    "ap": 1,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "自分のAPカードを2枚まで選び、アクティブにする。",
+    "trigger": "【ファイナル】自分のライフが無い場合、自分の山札の上から1枚を自分のライフエリアに置く。",
+    "triggerType": "ファイナル",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/ICG-1-076",
+    "uniqueId": "570901:UAPR/ICG-1-076",
+    "variants": [
+      {
+        "id": "UAPR/ICG-1-076",
+        "label": "UR",
+        "rarity": "UR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_ICG-1-076.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_ICG-1-076.webp"
+      },
+      {
+        "id": "UAPR/ICG-1-076_p1",
+        "label": "UR / P1",
+        "rarity": "UR",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_ICG-1-076_p1.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_ICG-1-076_p1.webp"
+      }
+    ]
+  },
+  {
     "cardNumber": "UAPR/ICG-AP01",
     "cardName": "アクションポイントカード(いちご100％)",
     "furigana": "",
@@ -378116,6 +378236,38 @@
         "parallel": false,
         "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_ICG-AP01.png?v9",
         "imagePath": "CardsWebP/プロモーションカード/UAPR_ICG-AP01.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/ICG-AP02",
+    "cardName": "アクションポイントカード(いちご100％)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "いちご100％",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/ICG-AP02",
+    "uniqueId": "570901:UAPR/ICG-AP02",
+    "variants": [
+      {
+        "id": "UAPR/ICG-AP02",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_ICG-AP02.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_ICG-AP02.webp"
       }
     ]
   },
@@ -378290,6 +378442,56 @@
         "parallel": true,
         "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_IMC-1-094_p1.png?v9",
         "imagePath": "CardsWebP/プロモーションカード/UAPR_IMC-1-094_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/IMC-1-102",
+    "cardName": "渋谷 凛",
+    "furigana": "しぶや りん",
+    "rarity": "OBC",
+    "cardType": "キャラクター",
+    "title": "アイドルマスター シンデレラガールズ",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "赤"
+    ],
+    "needEnergy": 5,
+    "ap": 1,
+    "bp": 4000,
+    "features": [
+      "new generations",
+      "お願い！シンデレラ"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "赤",
+        "count": 1
+      }
+    ],
+    "effectText": "【レイド】〈渋谷 凛〉アクティブにし、フロントLに移動できる【登場時】このキャラはこのターン中、【インパクト（1）】（アタックしてバトルに勝利した時、相手に1ダメージ）を得る。自分の場の元々のBPが4000の他の［特徴：new generations］の枚数×1000以下のBPの相手のフロントLのキャラを1枚まで選び、退場させる。",
+    "trigger": "【レイド】このカードを手札に加えるか、必要エナジーを満たしている場合、レイドさせる。",
+    "triggerType": "レイド",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/IMC-1-102",
+    "uniqueId": "570901:UAPR/IMC-1-102",
+    "variants": [
+      {
+        "id": "UAPR/IMC-1-102",
+        "label": "OBC",
+        "rarity": "OBC",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_IMC-1-102.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_IMC-1-102.webp"
+      },
+      {
+        "id": "UAPR/IMC-1-102_p1",
+        "label": "OBC / P1",
+        "rarity": "OBC",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_IMC-1-102_p1.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_IMC-1-102_p1.webp"
       }
     ]
   },
@@ -383886,6 +384088,133 @@
         "question": "自分の場のカードの下に置かれた「裏向きのカード」は、何が置かれているか確認できますか？",
         "answer": "はい、できます。自分の場のカードの下に置かれた「裏向きのカード」は確認できます。相手の場のカードの下に置かれた「裏向きのカード」は確認できません。",
         "sourceUrl": "https://www.unionarena-tcg.com/jp/faq/list.php?series=%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/MKR-1-045",
+    "cardName": "司波 深雪",
+    "furigana": "しば みゆき",
+    "rarity": "R",
+    "cardType": "キャラクター",
+    "title": "魔法科高校の劣等生",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 2,
+    "ap": 1,
+    "bp": 2500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "自分の場にカードが1枚もない場合、手札にあるこのカードの必要エナジーを【青×2】減らす。このキャラがレイドされた時、自分の手札を1枚場外に置いてもよい。そうした場合、自分の場外から〈お兄様、ご存分に〉を1枚まで手札に加える。（レイドしたキャラの【登場時】とこの効果は望む順で処理する）",
+    "trigger": "-",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/MKR-1-045",
+    "uniqueId": "570901:UAPR/MKR-1-045",
+    "variants": [
+      {
+        "id": "UAPR/MKR-1-045",
+        "label": "R",
+        "rarity": "R",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_MKR-1-045.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_MKR-1-045.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/MKR-1-048",
+    "cardName": "司波 深雪",
+    "furigana": "しば みゆき",
+    "rarity": "UR",
+    "cardType": "キャラクター",
+    "title": "魔法科高校の劣等生",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "【レイド】〈司波 深雪〉アクティブにし、フロントLに移動できる【アタック時】以下から1つまで選ぶ。このターン中に〈司波 深雪〉が既に選んだ効果は選べない。・自分の手札から必要エナジーを満たしカード名に「お兄様」を含むイベントカードをAPを支払わずに1枚使用する。・このキャラが登場したターン中の場合、自分の手札を1枚場外に置いてもよい。そうした場合、相手のフロントLのキャラを1枚選び、このターン中、「このキャラはブロックできない。」を与える。",
+    "trigger": "【レイド】このカードを手札に加えるか、必要エナジーを満たしている場合、レイドさせる。",
+    "triggerType": "レイド",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/MKR-1-048",
+    "uniqueId": "570901:UAPR/MKR-1-048",
+    "variants": [
+      {
+        "id": "UAPR/MKR-1-048",
+        "label": "UR",
+        "rarity": "UR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_MKR-1-048.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_MKR-1-048.webp"
+      },
+      {
+        "id": "UAPR/MKR-1-048_p1",
+        "label": "UR / P1",
+        "rarity": "UR",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_MKR-1-048_p1.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_MKR-1-048_p1.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/MKR-1-059",
+    "cardName": "司波 達也",
+    "furigana": "しば たつや",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "魔法科高校の劣等生",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "青"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": "4000-",
+    "features": [
+      "1-E"
+    ],
+    "generatedEnergy": [
+      {
+        "color": "青",
+        "count": 1
+      }
+    ],
+    "effectText": "このキャラはBP-2500。【アタック時】APを1支払ってもよい。そうした場合、このキャラはこのターン中、元々の効果を全て失う。",
+    "trigger": "【アクティブ】自分の場のキャラを1枚選び、アクティブにし、このターン中、BP+3000。",
+    "triggerType": "アクティブ",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/MKR-1-059",
+    "uniqueId": "570901:UAPR/MKR-1-059",
+    "variants": [
+      {
+        "id": "UAPR/MKR-1-059",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_MKR-1-059.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_MKR-1-059.webp"
       }
     ]
   },
@@ -390899,6 +391228,134 @@
     ]
   },
   {
+    "cardNumber": "UAPR/UAR2627-001",
+    "cardName": "アクションポイントカード(UNION ARENA)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "UNION ARENA",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/UAR2627-001",
+    "uniqueId": "570901:UAPR/UAR2627-001",
+    "variants": [
+      {
+        "id": "UAPR/UAR2627-001",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_UAR2627-001.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_UAR2627-001.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/UAR2627-002",
+    "cardName": "アクションポイントカード(UNION ARENA)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "UNION ARENA",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/UAR2627-002",
+    "uniqueId": "570901:UAPR/UAR2627-002",
+    "variants": [
+      {
+        "id": "UAPR/UAR2627-002",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_UAR2627-002.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_UAR2627-002.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/UAR2627-003",
+    "cardName": "アクションポイントカード(UNION ARENA)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "UNION ARENA",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/UAR2627-003",
+    "uniqueId": "570901:UAPR/UAR2627-003",
+    "variants": [
+      {
+        "id": "UAPR/UAR2627-003",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_UAR2627-003.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_UAR2627-003.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/UAR2627-004",
+    "cardName": "アクションポイントカード(UNION ARENA)",
+    "furigana": "",
+    "rarity": "",
+    "cardType": "アクションポイント",
+    "title": "UNION ARENA",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [],
+    "needEnergy": null,
+    "ap": null,
+    "bp": null,
+    "features": [],
+    "generatedEnergy": [],
+    "effectText": "",
+    "trigger": "",
+    "triggerType": "",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/UAR2627-004",
+    "uniqueId": "570901:UAPR/UAR2627-004",
+    "variants": [
+      {
+        "id": "UAPR/UAR2627-004",
+        "label": "通常",
+        "rarity": "",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_UAR2627-004.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_UAR2627-004.webp"
+      }
+    ]
+  },
+  {
     "cardNumber": "UAPR/UPD-1-036",
     "cardName": "トウカイテイオー",
     "furigana": "とうかいていおー",
@@ -390973,6 +391430,92 @@
         "parallel": false,
         "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_UPD-1-078.png?v9",
         "imagePath": "CardsWebP/プロモーションカード/UAPR_UPD-1-078.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/UPD-1-082",
+    "cardName": "スペシャルウィーク",
+    "furigana": "すぺしゃるうぃーく",
+    "rarity": "C",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 0,
+    "ap": 1,
+    "bp": 1500,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "-",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/UPD-1-082",
+    "uniqueId": "570901:UAPR/UPD-1-082",
+    "variants": [
+      {
+        "id": "UAPR/UPD-1-082",
+        "label": "C",
+        "rarity": "C",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_UPD-1-082.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_UPD-1-082.webp"
+      }
+    ]
+  },
+  {
+    "cardNumber": "UAPR/UPD-1-085",
+    "cardName": "スペシャルウィーク",
+    "furigana": "すぺしゃるうぃーく",
+    "rarity": "UR",
+    "cardType": "キャラクター",
+    "title": "ウマ娘 プリティーダービー",
+    "product": "プロモーションカード",
+    "productCode": "プロモーションカード",
+    "seriesCode": "570901",
+    "color": [
+      "緑"
+    ],
+    "needEnergy": 4,
+    "ap": 1,
+    "bp": 4000,
+    "features": [],
+    "generatedEnergy": [
+      {
+        "color": "緑",
+        "count": 1
+      }
+    ],
+    "effectText": "このキャラはエナジーLからアタックできる。【登場時】【エナジーLにある場合】自分のエナジーが7以上ある場合、このキャラをアクティブにする。【アタック時】【エナジーLにある場合】必要エナジーが3以下の自分のフロントLのキャラを1枚選び、このキャラと位置を入れ替えてもよい。入れ替えない場合、このキャラをフロントLに移動させる。",
+    "trigger": "【ゲット】このカードを手札に加える。",
+    "triggerType": "ゲット",
+    "sourceUrl": "https://www.unionarena-tcg.com/jp/cardlist/detail.php?card_no=UAPR/UPD-1-085",
+    "uniqueId": "570901:UAPR/UPD-1-085",
+    "variants": [
+      {
+        "id": "UAPR/UPD-1-085",
+        "label": "UR",
+        "rarity": "UR",
+        "parallel": false,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_UPD-1-085.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_UPD-1-085.webp"
+      },
+      {
+        "id": "UAPR/UPD-1-085_p1",
+        "label": "UR / P1",
+        "rarity": "UR",
+        "parallel": true,
+        "imageUrl": "https://www.unionarena-tcg.com/jp/images/cardlist/card/UAPR_UPD-1-085_p1.png?v9",
+        "imagePath": "CardsWebP/プロモーションカード/UAPR_UPD-1-085_p1.webp"
       }
     ]
   },
